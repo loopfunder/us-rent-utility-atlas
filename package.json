@@ -1,0 +1,21 @@
+{
+  "name": "us-rent-utility-atlas",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "US Metro Rent & Utility Atlas — verified HUD FY 2026 FMRs, Census 2024 ACS 1-Year rent and income metrics, and EIA 2024 state residential electricity prices across 30 major U.S. metros (CC0-1.0).",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "fetch": "python3 tools/fetch-public-data.py",
+    "check": "node tools/desk-check/local.mjs",
+    "build": "node tools/build-atlas.mjs",
+    "test": "node --test test/*.mjs",
+    "rubric": "node tools/gauntlet-rubric.mjs",
+    "registry": "node tools/registry/build-data-index.mjs --local",
+    "catalog": "node tools/remix/build-data-catalog.mjs --site dist/atlas --out dist/atlas/catalog.json",
+    "release": "node tools/remix/build-release.mjs"
+  }
+}

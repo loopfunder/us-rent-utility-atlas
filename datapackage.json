@@ -1,0 +1,277 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-rent-utility-atlas",
+  "title": "US Metro Rent & Utility Atlas",
+  "description": "Canonical CC0-1.0 records combining HUD FY 2026 Fair Market Rents, U.S. Census 2024 ACS 1-Year rent and income metrics, and EIA 2024 state residential electricity prices across 30 major U.S. metro areas.",
+  "homepage": "https://loopfunder.github.io/us-rent-utility-atlas/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HUD FY 2026 Fair Market Rents (eGIS FeatureServer)",
+      "path": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0"
+    },
+    {
+      "title": "EIA 2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+      "path": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+    },
+    {
+      "title": "U.S. Census Bureau 2024 ACS 1-Year Summary Files (B01003, B19013, B25064, B25070)",
+      "path": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "all-metros-ndjson",
+      "path": "data/all.ndjson",
+      "mediatype": "application/x-ndjson",
+      "bytes": 121606,
+      "hash": "sha256:44199333cb4ac46722628b63758bb9dd2b31248ae7e5563a7a031da2b16a70d8"
+    },
+    {
+      "name": "m001",
+      "title": "New York-Newark-Jersey City, NY-NJ",
+      "path": "data/m001/data.json",
+      "mediatype": "application/json",
+      "bytes": 4670,
+      "hash": "sha256:b547083f2ae118922e19f9c1e993f37d149bf32441d5fe2973537c1c232e6f42"
+    },
+    {
+      "name": "m002",
+      "title": "Los Angeles-Long Beach-Anaheim, CA",
+      "path": "data/m002/data.json",
+      "mediatype": "application/json",
+      "bytes": 4691,
+      "hash": "sha256:8179971cd0e79c722b745affd712407107a038c378d1d72f928a661000aac88a"
+    },
+    {
+      "name": "m003",
+      "title": "Chicago-Naperville-Elgin, IL-IN",
+      "path": "data/m003/data.json",
+      "mediatype": "application/json",
+      "bytes": 4677,
+      "hash": "sha256:a39f13602cd1123cc7582bf3ce978d4b9c8a9579f776fa744530dd4aafd95ed2"
+    },
+    {
+      "name": "m004",
+      "title": "Dallas-Fort Worth-Arlington, TX",
+      "path": "data/m004/data.json",
+      "mediatype": "application/json",
+      "bytes": 4655,
+      "hash": "sha256:5723f511b42236361d2e5effe711d7c1db1641560b5a1ee1a0ba3f19fe859eea"
+    },
+    {
+      "name": "m005",
+      "title": "Houston-Pasadena-The Woodlands, TX",
+      "path": "data/m005/data.json",
+      "mediatype": "application/json",
+      "bytes": 4687,
+      "hash": "sha256:8e2283fd0d2e9728ed2cdac5d3eecbacc7519d37fa87dc589fb017a2d8ff70e3"
+    },
+    {
+      "name": "m006",
+      "title": "Miami-Fort Lauderdale-West Palm Beach, FL",
+      "path": "data/m006/data.json",
+      "mediatype": "application/json",
+      "bytes": 4695,
+      "hash": "sha256:edda62308d8753f9310f93947e8b9f45a12d3215f3583953d962b122c5070ec2"
+    },
+    {
+      "name": "m007",
+      "title": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+      "path": "data/m007/data.json",
+      "mediatype": "application/json",
+      "bytes": 4724,
+      "hash": "sha256:8368a2c33125e4c522ad543c8dc8d5061633824d6252a2870aa84bd37b9f1fea"
+    },
+    {
+      "name": "m008",
+      "title": "Atlanta-Sandy Springs-Roswell, GA",
+      "path": "data/m008/data.json",
+      "mediatype": "application/json",
+      "bytes": 4682,
+      "hash": "sha256:a6348f77a67fc5a111fe64f597af4bf808232ab7309f41ff340c0f7253dadc4a"
+    },
+    {
+      "name": "m009",
+      "title": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+      "path": "data/m009/data.json",
+      "mediatype": "application/json",
+      "bytes": 4705,
+      "hash": "sha256:65aa3c101b35923e4de536873e9207870046995fafbd83aaab363719ac5b0c03"
+    },
+    {
+      "name": "m010",
+      "title": "Phoenix-Mesa-Chandler, AZ",
+      "path": "data/m010/data.json",
+      "mediatype": "application/json",
+      "bytes": 4642,
+      "hash": "sha256:9928b04703704b53760762712eb48606d4ffc85f84e092c24bfe1d1b5b28f9ce"
+    },
+    {
+      "name": "m011",
+      "title": "Boston-Cambridge-Newton, MA-NH",
+      "path": "data/m011/data.json",
+      "mediatype": "application/json",
+      "bytes": 4682,
+      "hash": "sha256:ad03835ac0c83e0e30842db9a880fed2078f7ef15ba4d962e8ca986e4464c22d"
+    },
+    {
+      "name": "m012",
+      "title": "Riverside-San Bernardino-Ontario, CA",
+      "path": "data/m012/data.json",
+      "mediatype": "application/json",
+      "bytes": 4678,
+      "hash": "sha256:422687a2d1a97475fdec871b130115c8e3bd091f13cb3ba769a4927966ca971f"
+    },
+    {
+      "name": "m013",
+      "title": "San Francisco-Oakland-Fremont, CA",
+      "path": "data/m013/data.json",
+      "mediatype": "application/json",
+      "bytes": 4669,
+      "hash": "sha256:a2db345f9a0f578c83e54e50a0e58e8456142d8f45cb9418fdaf54918bbb4395"
+    },
+    {
+      "name": "m014",
+      "title": "Detroit-Warren-Dearborn, MI",
+      "path": "data/m014/data.json",
+      "mediatype": "application/json",
+      "bytes": 4664,
+      "hash": "sha256:bf4972a9349e588fe6a4a2cac91f65b5b8e3b2609091167c64fa5dbec1467068"
+    },
+    {
+      "name": "m015",
+      "title": "Seattle-Tacoma-Bellevue, WA",
+      "path": "data/m015/data.json",
+      "mediatype": "application/json",
+      "bytes": 4658,
+      "hash": "sha256:064c1c1fbb10825f255d2e2451df62ad61f9b470593fdc1d47f23eae662da324"
+    },
+    {
+      "name": "m016",
+      "title": "Minneapolis-St. Paul-Bloomington, MN-WI",
+      "path": "data/m016/data.json",
+      "mediatype": "application/json",
+      "bytes": 4702,
+      "hash": "sha256:596c1e57f9f4bfd0c03ee3eb578db25cb210177bf6580c948b5d337380dfc8d8"
+    },
+    {
+      "name": "m017",
+      "title": "Tampa-St. Petersburg-Clearwater, FL",
+      "path": "data/m017/data.json",
+      "mediatype": "application/json",
+      "bytes": 4674,
+      "hash": "sha256:bda7607404d1766e8593ff87eb5d85e2ce571249bcac691f64eb0b8361c38233"
+    },
+    {
+      "name": "m018",
+      "title": "San Diego-Chula Vista-Carlsbad, CA",
+      "path": "data/m018/data.json",
+      "mediatype": "application/json",
+      "bytes": 4673,
+      "hash": "sha256:e8af587c0e14cfda9ba50593eb1ebe7e3e9966423b582b7de93b0148ed476b44"
+    },
+    {
+      "name": "m019",
+      "title": "Denver-Aurora-Centennial, CO",
+      "path": "data/m019/data.json",
+      "mediatype": "application/json",
+      "bytes": 4652,
+      "hash": "sha256:7fdcea538d1eef6b1fe3ad0cc2f781a1f79f800db5a1dceaaab469b529771494"
+    },
+    {
+      "name": "m020",
+      "title": "Orlando-Kissimmee-Sanford, FL",
+      "path": "data/m020/data.json",
+      "mediatype": "application/json",
+      "bytes": 4656,
+      "hash": "sha256:0d14398e705c136c5613159996111338ab7327774c12381d880a870660efeb5c"
+    },
+    {
+      "name": "m021",
+      "title": "Charlotte-Concord-Gastonia, NC-SC",
+      "path": "data/m021/data.json",
+      "mediatype": "application/json",
+      "bytes": 4688,
+      "hash": "sha256:4e28c3c619332d7949e0607499a0bcc25a3a6f7213896f61eee72eb4fb605685"
+    },
+    {
+      "name": "m022",
+      "title": "Baltimore-Columbia-Towson, MD",
+      "path": "data/m022/data.json",
+      "mediatype": "application/json",
+      "bytes": 4655,
+      "hash": "sha256:41aaaec1df9fd949d769dcdfbe400c9b849cabf961dbfc98e7abf7f340a255a9"
+    },
+    {
+      "name": "m023",
+      "title": "St. Louis, MO-IL",
+      "path": "data/m023/data.json",
+      "mediatype": "application/json",
+      "bytes": 4632,
+      "hash": "sha256:784c28c4acabe388d22d7a1821c3601dfd39579183eab865e1e08d5b268747b6"
+    },
+    {
+      "name": "m024",
+      "title": "San Antonio-New Braunfels, TX",
+      "path": "data/m024/data.json",
+      "mediatype": "application/json",
+      "bytes": 4669,
+      "hash": "sha256:581b237c554dd712de52a93cffa14acbcadebb798a8ad979ccd3157e2e8fd632"
+    },
+    {
+      "name": "m025",
+      "title": "Austin-Round Rock-San Marcos, TX",
+      "path": "data/m025/data.json",
+      "mediatype": "application/json",
+      "bytes": 4663,
+      "hash": "sha256:dd48b547b3e5b814da69a1e25912ee1213bd8c823a733a1ecaa8c1722cdc9b7b"
+    },
+    {
+      "name": "m026",
+      "title": "Portland-Vancouver-Hillsboro, OR-WA",
+      "path": "data/m026/data.json",
+      "mediatype": "application/json",
+      "bytes": 4669,
+      "hash": "sha256:f18e9584c95c4a7d6ece7d9d4c1f12f73a79ba2c55ec99db47afee1a33fa2ba3"
+    },
+    {
+      "name": "m027",
+      "title": "Sacramento-Roseville-Folsom, CA",
+      "path": "data/m027/data.json",
+      "mediatype": "application/json",
+      "bytes": 4686,
+      "hash": "sha256:7cffc0025b4a4ca96321c4959a08d2b7fdb37e4f60a49d8741dd095e89d2ed8b"
+    },
+    {
+      "name": "m028",
+      "title": "Pittsburgh, PA",
+      "path": "data/m028/data.json",
+      "mediatype": "application/json",
+      "bytes": 4633,
+      "hash": "sha256:83b5a6b950e4b8dd52edaa2c3a076b735e8bdd32e792b14c29523211f64ba60f"
+    },
+    {
+      "name": "m029",
+      "title": "Las Vegas-Henderson-North Las Vegas, NV",
+      "path": "data/m029/data.json",
+      "mediatype": "application/json",
+      "bytes": 4681,
+      "hash": "sha256:177195498837f9a1afdbcf76a266f3559b33796beee70b9337174b466df86bfb"
+    },
+    {
+      "name": "m030",
+      "title": "Cincinnati, OH-KY-IN",
+      "path": "data/m030/data.json",
+      "mediatype": "application/json",
+      "bytes": 4640,
+      "hash": "sha256:66f7150e82c8187da627bb67131e9c041c3525f5e6b8fffab529f924f979589a"
+    }
+  ]
+}

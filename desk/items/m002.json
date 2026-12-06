@@ -1,0 +1,35 @@
+{
+  "item_id": "m002",
+  "title": "Los Angeles-Long Beach-Anaheim, CA",
+  "points": 3,
+  "agree": 2,
+  "slot_path": "data/m002/data.json",
+  "detail": {
+    "summary": "Extract canonical HUD FY 2026 FMR, EIA 2024 residential electricity, and Census 2024 ACS 1-Year rent metrics for Los Angeles-Long Beach-Anaheim, CA (CBSA 31080).",
+    "effort": "light",
+    "tier": "starter",
+    "cbsa_code": "31080",
+    "primary_state": "CA",
+    "region": "West",
+    "measures": [
+      "canonical data.json",
+      "blind agreement = 2",
+      "CC0-1.0 only",
+      "attested_original: true"
+    ]
+  },
+  "spec": {
+    "tier": "starter",
+    "agree": 2,
+    "canonical_file": "data.json",
+    "allowed_licences": [
+      "CC0-1.0"
+    ],
+    "require_attested_original": true,
+    "limits": {
+      "max_bytes": 65536,
+      "sorted_keys": true,
+      "no_timestamps": true
+    }
+  }
+}

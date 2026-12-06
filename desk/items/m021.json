@@ -1,0 +1,35 @@
+{
+  "item_id": "m021",
+  "title": "Charlotte-Concord-Gastonia, NC-SC",
+  "points": 3,
+  "agree": 2,
+  "slot_path": "data/m021/data.json",
+  "detail": {
+    "summary": "Extract canonical HUD FY 2026 FMR, EIA 2024 residential electricity, and Census 2024 ACS 1-Year rent metrics for Charlotte-Concord-Gastonia, NC-SC (CBSA 16740).",
+    "effort": "light",
+    "tier": "final",
+    "cbsa_code": "16740",
+    "primary_state": "NC",
+    "region": "South",
+    "measures": [
+      "canonical data.json",
+      "blind agreement = 2",
+      "CC0-1.0 only",
+      "attested_original: true"
+    ]
+  },
+  "spec": {
+    "tier": "final",
+    "agree": 2,
+    "canonical_file": "data.json",
+    "allowed_licences": [
+      "CC0-1.0"
+    ],
+    "require_attested_original": true,
+    "limits": {
+      "max_bytes": 65536,
+      "sorted_keys": true,
+      "no_timestamps": true
+    }
+  }
+}

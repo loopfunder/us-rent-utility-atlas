@@ -1,0 +1,97 @@
+# Managed by the shared desk kit — edits will be overwritten by sync-remix-kit.
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag (latest or vX.Y.Z)
+        required: false
+        default: latest
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run unit and security tests
+        run: npm test
+
+      - name: Validate all metro records
+        run: npm run check -- --all
+
+      - name: Build release zip
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          node tools/remix/fetch-desk-credits.mjs --out dist/credits.json || cp desk/credits.json dist/credits.json
+          node tools/remix/build-release.mjs --out dist --credits dist/credits.json
+          rm -f dist/credits.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: us-rent-utility-atlas-release
+          path: dist/*.zip
+
+  release:
+    needs: build
+    if: ${{ !github.event.repository.private && (startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch') }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: us-rent-utility-atlas-release
+          path: dist
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+          GITHUB_SHA: ${{ github.sha }}
+          TAG_INPUT: ${{ github.event.inputs.tag || '' }}
+          REF_NAME: ${{ github.ref_name }}
+          RELEASE_TITLE: "US Metro Rent & Utility Atlas"
+          PROJECT_SLUG: "us-rent-utility-atlas"
+        run: |
+          set -euo pipefail
+          TAG="${TAG_INPUT:-$REF_NAME}"
+          if [[ ! "$TAG" =~ ^(latest|v[0-9A-Za-z._-]+)$ ]]; then
+            echo "::error::Invalid release tag: $TAG"
+            exit 1
+          fi
+          ZIP=$(find dist -maxdepth 1 -name '*.zip' | sort | head -n 1)
+          if [ -z "$ZIP" ] || [ ! -f "$ZIP" ]; then
+            echo "::error::No release zip found under dist/"
+            exit 1
+          fi
+          {
+            echo "$RELEASE_TITLE ($TAG)"
+            echo ""
+            echo "Deterministic CC0-1.0 release archive for $PROJECT_SLUG (commit ${GITHUB_SHA:0:12})."
+          } > dist/release-notes.md
+          if gh release view "$TAG" --repo "$GITHUB_REPO" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ZIP" --repo "$GITHUB_REPO" --clobber
+          else
+            gh release create "$TAG" "$ZIP" --repo "$GITHUB_REPO" --target "$GITHUB_SHA" --title "$RELEASE_TITLE $TAG" --notes-file dist/release-notes.md
+          fi

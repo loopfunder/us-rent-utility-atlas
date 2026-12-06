@@ -1,0 +1,3434 @@
+{
+  "version": 1,
+  "project": "us-rent-utility-atlas",
+  "generated_by": "tools/registry/build-data-index.mjs",
+  "counts": {
+    "total": 30,
+    "built": 30,
+    "open": 0
+  },
+  "credits": [
+    {
+      "id": "m001",
+      "title": "New York-Newark-Jersey City, NY-NJ",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m002",
+      "title": "Los Angeles-Long Beach-Anaheim, CA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m003",
+      "title": "Chicago-Naperville-Elgin, IL-IN",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m004",
+      "title": "Dallas-Fort Worth-Arlington, TX",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m005",
+      "title": "Houston-Pasadena-The Woodlands, TX",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m006",
+      "title": "Miami-Fort Lauderdale-West Palm Beach, FL",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m007",
+      "title": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m008",
+      "title": "Atlanta-Sandy Springs-Roswell, GA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m009",
+      "title": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m010",
+      "title": "Phoenix-Mesa-Chandler, AZ",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m011",
+      "title": "Boston-Cambridge-Newton, MA-NH",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m012",
+      "title": "Riverside-San Bernardino-Ontario, CA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m013",
+      "title": "San Francisco-Oakland-Fremont, CA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m014",
+      "title": "Detroit-Warren-Dearborn, MI",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m015",
+      "title": "Seattle-Tacoma-Bellevue, WA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m016",
+      "title": "Minneapolis-St. Paul-Bloomington, MN-WI",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m017",
+      "title": "Tampa-St. Petersburg-Clearwater, FL",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m018",
+      "title": "San Diego-Chula Vista-Carlsbad, CA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m019",
+      "title": "Denver-Aurora-Centennial, CO",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m020",
+      "title": "Orlando-Kissimmee-Sanford, FL",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m021",
+      "title": "Charlotte-Concord-Gastonia, NC-SC",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m022",
+      "title": "Baltimore-Columbia-Towson, MD",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m023",
+      "title": "St. Louis, MO-IL",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m024",
+      "title": "San Antonio-New Braunfels, TX",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m025",
+      "title": "Austin-Round Rock-San Marcos, TX",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m026",
+      "title": "Portland-Vancouver-Hillsboro, OR-WA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m027",
+      "title": "Sacramento-Roseville-Folsom, CA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m028",
+      "title": "Pittsburgh, PA",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m029",
+      "title": "Las Vegas-Henderson-North Las Vegas, NV",
+      "maker": "~atlas-curator"
+    },
+    {
+      "id": "m030",
+      "title": "Cincinnati, OH-KY-IN",
+      "maker": "~atlas-curator"
+    }
+  ],
+  "items": [
+    {
+      "id": "m001",
+      "item_id": "m001",
+      "title": "New York-Newark-Jersey City, NY-NJ",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "35620",
+        "census_acs": {
+          "acs_geo_id": "310M700US35620",
+          "median_gross_rent_usd": 1851,
+          "median_household_income_usd": 99852,
+          "population": 19940274,
+          "rent_burden_30pct_plus_pct": 52,
+          "renter_households_30pct_plus": 1801195,
+          "renter_households_computed": 3465378,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 139.53,
+          "avg_monthly_kwh": 571.16,
+          "cents_per_kwh": 24.43,
+          "customers": 7420214,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "New York",
+          "state_abbr": "NY"
+        },
+        "hud_fmr": {
+          "area_name": "New York, NY HUD Metro FMR Area",
+          "fmr_0br_usd": 2529,
+          "fmr_1br_usd": 2655,
+          "fmr_2br_usd": 2910,
+          "fmr_3br_usd": 3644,
+          "fmr_4br_usd": 3959,
+          "fmr_code": "METRO35620MM5600",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m001",
+        "metro_name": "New York-Newark-Jersey City, NY-NJ",
+        "primary_state": "NY",
+        "region": "Northeast",
+        "source_bytes": 1335,
+        "source_sha256": "48fda420f84c656a6868ddad83a0ef6be01762214d0685b138aa12ce3579f4aa",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO35620MM5600%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1335,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "48fda420f84c656a6868ddad83a0ef6be01762214d0685b138aa12ce3579f4aa",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO35620MM5600%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "New York-Newark-Jersey City, NY-NJ"
+      }
+    },
+    {
+      "id": "m002",
+      "item_id": "m002",
+      "title": "Los Angeles-Long Beach-Anaheim, CA",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "31080",
+        "census_acs": {
+          "acs_geo_id": "310M700US31080",
+          "median_gross_rent_usd": 2114,
+          "median_household_income_usd": 96405,
+          "population": 12927614,
+          "rent_burden_30pct_plus_pct": 57.3,
+          "renter_households_30pct_plus": 1297179,
+          "renter_households_computed": 2264762,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 160.86,
+          "avg_monthly_kwh": 503.21,
+          "cents_per_kwh": 31.97,
+          "customers": 14217180,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "California",
+          "state_abbr": "CA"
+        },
+        "hud_fmr": {
+          "area_name": "Los Angeles-Long Beach-Glendale, CA HUD Metro FMR Area",
+          "fmr_0br_usd": 1863,
+          "fmr_1br_usd": 2085,
+          "fmr_2br_usd": 2601,
+          "fmr_3br_usd": 3298,
+          "fmr_4br_usd": 3672,
+          "fmr_code": "METRO31080MM4480",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m002",
+        "metro_name": "Los Angeles-Long Beach-Anaheim, CA",
+        "primary_state": "CA",
+        "region": "West",
+        "source_bytes": 1358,
+        "source_sha256": "8d9fdbdae7f7e32d534e26ba9e9fae6f15f47b454bea0ccc04dc358d434e9d8b",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO31080MM4480%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1358,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8d9fdbdae7f7e32d534e26ba9e9fae6f15f47b454bea0ccc04dc358d434e9d8b",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO31080MM4480%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Los Angeles-Long Beach-Anaheim, CA"
+      }
+    },
+    {
+      "id": "m003",
+      "item_id": "m003",
+      "title": "Chicago-Naperville-Elgin, IL-IN",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "16980",
+        "census_acs": {
+          "acs_geo_id": "310M700US16980",
+          "median_gross_rent_usd": 1469,
+          "median_household_income_usd": 90770,
+          "population": 9406924,
+          "rent_burden_30pct_plus_pct": 50.5,
+          "renter_households_30pct_plus": 598924,
+          "renter_households_computed": 1186977,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 109.99,
+          "avg_monthly_kwh": 693.11,
+          "cents_per_kwh": 15.87,
+          "customers": 5392477,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Illinois",
+          "state_abbr": "IL"
+        },
+        "hud_fmr": {
+          "area_name": "Chicago-Joliet-Naperville, IL HUD Metro FMR Area",
+          "fmr_0br_usd": 1480,
+          "fmr_1br_usd": 1581,
+          "fmr_2br_usd": 1781,
+          "fmr_3br_usd": 2294,
+          "fmr_4br_usd": 2653,
+          "fmr_code": "METRO16980M16980",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m003",
+        "metro_name": "Chicago-Naperville-Elgin, IL-IN",
+        "primary_state": "IL",
+        "region": "Midwest",
+        "source_bytes": 1352,
+        "source_sha256": "aea1819e9e4905f6b0deae157a3e2c25a14306162168c557b8be8190d65787ea",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO16980M16980%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1352,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "aea1819e9e4905f6b0deae157a3e2c25a14306162168c557b8be8190d65787ea",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO16980M16980%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Chicago-Naperville-Elgin, IL-IN"
+      }
+    },
+    {
+      "id": "m004",
+      "item_id": "m004",
+      "title": "Dallas-Fort Worth-Arlington, TX",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "19100",
+        "census_acs": {
+          "acs_geo_id": "310M700US19100",
+          "median_gross_rent_usd": 1718,
+          "median_household_income_usd": 92733,
+          "population": 8344032,
+          "rent_burden_30pct_plus_pct": 52.5,
+          "renter_households_30pct_plus": 602772,
+          "renter_households_computed": 1148755,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 163.72,
+          "avg_monthly_kwh": 1096.15,
+          "cents_per_kwh": 14.94,
+          "customers": 12547863,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Texas",
+          "state_abbr": "TX"
+        },
+        "hud_fmr": {
+          "area_name": "Dallas, TX HUD Metro FMR Area",
+          "fmr_0br_usd": 1582,
+          "fmr_1br_usd": 1648,
+          "fmr_2br_usd": 1931,
+          "fmr_3br_usd": 2431,
+          "fmr_4br_usd": 3091,
+          "fmr_code": "METRO19100M19100",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m004",
+        "metro_name": "Dallas-Fort Worth-Arlington, TX",
+        "primary_state": "TX",
+        "region": "South",
+        "source_bytes": 1333,
+        "source_sha256": "2cd32b47b0496f9b9572bc2e41622202569a7e371558a0329770f2ecb1046f83",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO19100M19100%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1333,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2cd32b47b0496f9b9572bc2e41622202569a7e371558a0329770f2ecb1046f83",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO19100M19100%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Dallas-Fort Worth-Arlington, TX"
+      }
+    },
+    {
+      "id": "m005",
+      "item_id": "m005",
+      "title": "Houston-Pasadena-The Woodlands, TX",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "26420",
+        "census_acs": {
+          "acs_geo_id": "310M700US26420",
+          "median_gross_rent_usd": 1469,
+          "median_household_income_usd": 81417,
+          "population": 7796182,
+          "rent_burden_30pct_plus_pct": 55.2,
+          "renter_households_30pct_plus": 564477,
+          "renter_households_computed": 1022843,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 163.72,
+          "avg_monthly_kwh": 1096.15,
+          "cents_per_kwh": 14.94,
+          "customers": 12547863,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Texas",
+          "state_abbr": "TX"
+        },
+        "hud_fmr": {
+          "area_name": "Houston-The Woodlands-Sugar Land, TX HUD Metro FMR Area",
+          "fmr_0br_usd": 1280,
+          "fmr_1br_usd": 1323,
+          "fmr_2br_usd": 1573,
+          "fmr_3br_usd": 2116,
+          "fmr_4br_usd": 2639,
+          "fmr_code": "METRO26420M26420",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m005",
+        "metro_name": "Houston-Pasadena-The Woodlands, TX",
+        "primary_state": "TX",
+        "region": "South",
+        "source_bytes": 1359,
+        "source_sha256": "6997d3f75dc41b8a966df2bc62cb013093dd5333ddb1e47eb417127bef1a308f",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO26420M26420%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1359,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "6997d3f75dc41b8a966df2bc62cb013093dd5333ddb1e47eb417127bef1a308f",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO26420M26420%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Houston-Pasadena-The Woodlands, TX"
+      }
+    },
+    {
+      "id": "m006",
+      "item_id": "m006",
+      "title": "Miami-Fort Lauderdale-West Palm Beach, FL",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "33100",
+        "census_acs": {
+          "acs_geo_id": "310M700US33100",
+          "median_gross_rent_usd": 2083,
+          "median_household_income_usd": 80625,
+          "population": 6457988,
+          "rent_burden_30pct_plus_pct": 65.8,
+          "renter_households_30pct_plus": 580418,
+          "renter_households_computed": 882414,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 156.09,
+          "avg_monthly_kwh": 1104.13,
+          "cents_per_kwh": 14.14,
+          "customers": 10443373,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Florida",
+          "state_abbr": "FL"
+        },
+        "hud_fmr": {
+          "area_name": "Miami-Miami Beach-Kendall, FL HUD Metro FMR Area",
+          "fmr_0br_usd": 1828,
+          "fmr_1br_usd": 1995,
+          "fmr_2br_usd": 2436,
+          "fmr_3br_usd": 3127,
+          "fmr_4br_usd": 3613,
+          "fmr_code": "METRO33100MM5000",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m006",
+        "metro_name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+        "primary_state": "FL",
+        "region": "South",
+        "source_bytes": 1352,
+        "source_sha256": "d65422578f296da8d9fd440d58d2018f2a92dca44b190ef795135426612cb8a1",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO33100MM5000%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1352,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "d65422578f296da8d9fd440d58d2018f2a92dca44b190ef795135426612cb8a1",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO33100MM5000%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Miami-Fort Lauderdale-West Palm Beach, FL"
+      }
+    },
+    {
+      "id": "m007",
+      "item_id": "m007",
+      "title": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "47900",
+        "census_acs": {
+          "acs_geo_id": "310M700US47900",
+          "median_gross_rent_usd": 2037,
+          "median_household_income_usd": 126244,
+          "population": 6437907,
+          "rent_burden_30pct_plus_pct": 48.4,
+          "renter_households_30pct_plus": 407996,
+          "renter_households_computed": 843539,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 113.23,
+          "avg_monthly_kwh": 639.37,
+          "cents_per_kwh": 17.71,
+          "customers": 318780,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "District of Columbia",
+          "state_abbr": "DC"
+        },
+        "hud_fmr": {
+          "area_name": "Washington-Arlington-Alexandria, DC-VA-MD HUD Metro FMR Area",
+          "fmr_0br_usd": 1953,
+          "fmr_1br_usd": 2015,
+          "fmr_2br_usd": 2246,
+          "fmr_3br_usd": 2835,
+          "fmr_4br_usd": 3332,
+          "fmr_code": "METRO47900M47900",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m007",
+        "metro_name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+        "primary_state": "DC",
+        "region": "South",
+        "source_bytes": 1364,
+        "source_sha256": "2d71882ad95eca3035cec620dbdbb42bb45adf540b5545d083d8327577990fd7",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO47900M47900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1364,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2d71882ad95eca3035cec620dbdbb42bb45adf540b5545d083d8327577990fd7",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO47900M47900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Washington-Arlington-Alexandria, DC-VA-MD-WV"
+      }
+    },
+    {
+      "id": "m008",
+      "item_id": "m008",
+      "title": "Atlanta-Sandy Springs-Roswell, GA",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "12060",
+        "census_acs": {
+          "acs_geo_id": "310M700US12060",
+          "median_gross_rent_usd": 1770,
+          "median_household_income_usd": 92344,
+          "population": 6409047,
+          "rent_burden_30pct_plus_pct": 56.1,
+          "renter_households_30pct_plus": 422185,
+          "renter_households_computed": 753229,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 151.25,
+          "avg_monthly_kwh": 1074.01,
+          "cents_per_kwh": 14.08,
+          "customers": 4815501,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Georgia",
+          "state_abbr": "GA"
+        },
+        "hud_fmr": {
+          "area_name": "Atlanta-Sandy Springs-Roswell, GA HUD Metro FMR Area",
+          "fmr_0br_usd": 1585,
+          "fmr_1br_usd": 1660,
+          "fmr_2br_usd": 1820,
+          "fmr_3br_usd": 2182,
+          "fmr_4br_usd": 2605,
+          "fmr_code": "METRO12060M12060",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m008",
+        "metro_name": "Atlanta-Sandy Springs-Roswell, GA",
+        "primary_state": "GA",
+        "region": "South",
+        "source_bytes": 1356,
+        "source_sha256": "665ed03774d3a3d866f8fe3258d98ec0f698adfcb05f28e542fd0a80af8d9e93",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO12060M12060%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1356,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "665ed03774d3a3d866f8fe3258d98ec0f698adfcb05f28e542fd0a80af8d9e93",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO12060M12060%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Atlanta-Sandy Springs-Roswell, GA"
+      }
+    },
+    {
+      "id": "m009",
+      "item_id": "m009",
+      "title": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "37980",
+        "census_acs": {
+          "acs_geo_id": "310M700US37980",
+          "median_gross_rent_usd": 1567,
+          "median_household_income_usd": 90850,
+          "population": 6330422,
+          "rent_burden_30pct_plus_pct": 52.7,
+          "renter_households_30pct_plus": 412482,
+          "renter_households_computed": 783376,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 145.17,
+          "avg_monthly_kwh": 817.17,
+          "cents_per_kwh": 17.77,
+          "customers": 5534580,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Pennsylvania",
+          "state_abbr": "PA"
+        },
+        "hud_fmr": {
+          "area_name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD MSA",
+          "fmr_0br_usd": 1397,
+          "fmr_1br_usd": 1520,
+          "fmr_2br_usd": 1810,
+          "fmr_3br_usd": 2170,
+          "fmr_4br_usd": 2423,
+          "fmr_code": "METRO37980M37980",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m009",
+        "metro_name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+        "primary_state": "PA",
+        "region": "Northeast",
+        "source_bytes": 1351,
+        "source_sha256": "ff0c40144ab669c4b19aa93a024f9a0ec8d0ff56a7ea10edb6679fa7ec5b6128",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO37980M37980%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1351,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "ff0c40144ab669c4b19aa93a024f9a0ec8d0ff56a7ea10edb6679fa7ec5b6128",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO37980M37980%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD"
+      }
+    },
+    {
+      "id": "m010",
+      "item_id": "m010",
+      "title": "Phoenix-Mesa-Chandler, AZ",
+      "category": "starter",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "38060",
+        "census_acs": {
+          "acs_geo_id": "310M700US38060",
+          "median_gross_rent_usd": 1819,
+          "median_household_income_usd": 90133,
+          "population": 5186958,
+          "rent_burden_30pct_plus_pct": 54,
+          "renter_households_30pct_plus": 337274,
+          "renter_households_computed": 624515,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 160.24,
+          "avg_monthly_kwh": 1074.92,
+          "cents_per_kwh": 14.91,
+          "customers": 3134733,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Arizona",
+          "state_abbr": "AZ"
+        },
+        "hud_fmr": {
+          "area_name": "Phoenix-Mesa-Chandler, AZ MSA",
+          "fmr_0br_usd": 1457,
+          "fmr_1br_usd": 1583,
+          "fmr_2br_usd": 1839,
+          "fmr_3br_usd": 2452,
+          "fmr_4br_usd": 2720,
+          "fmr_code": "METRO38060M38060",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m010",
+        "metro_name": "Phoenix-Mesa-Chandler, AZ",
+        "primary_state": "AZ",
+        "region": "West",
+        "source_bytes": 1333,
+        "source_sha256": "883b30907381193158964041b46c1c9273fa3319c26fe410a5e340a9661c7829",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38060M38060%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1333,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "883b30907381193158964041b46c1c9273fa3319c26fe410a5e340a9661c7829",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38060M38060%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Phoenix-Mesa-Chandler, AZ"
+      }
+    },
+    {
+      "id": "m011",
+      "item_id": "m011",
+      "title": "Boston-Cambridge-Newton, MA-NH",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "14460",
+        "census_acs": {
+          "acs_geo_id": "310M700US14460",
+          "median_gross_rent_usd": 2093,
+          "median_household_income_usd": 117825,
+          "population": 5025517,
+          "rent_burden_30pct_plus_pct": 51.5,
+          "renter_households_30pct_plus": 372582,
+          "renter_households_computed": 723095,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 167.2,
+          "avg_monthly_kwh": 569.68,
+          "cents_per_kwh": 29.35,
+          "customers": 2924535,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Massachusetts",
+          "state_abbr": "MA"
+        },
+        "hud_fmr": {
+          "area_name": "Boston-Cambridge-Quincy, MA-NH HUD Metro FMR Area",
+          "fmr_0br_usd": 2359,
+          "fmr_1br_usd": 2476,
+          "fmr_2br_usd": 2941,
+          "fmr_3br_usd": 3526,
+          "fmr_4br_usd": 3894,
+          "fmr_code": "METRO14460MM1120",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m011",
+        "metro_name": "Boston-Cambridge-Newton, MA-NH",
+        "primary_state": "MA",
+        "region": "Northeast",
+        "source_bytes": 1353,
+        "source_sha256": "6815f8c3081c7cd92d2ffab54b6287b107bccb89df091edbac0cb427500fb275",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO14460MM1120%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1353,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "6815f8c3081c7cd92d2ffab54b6287b107bccb89df091edbac0cb427500fb275",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO14460MM1120%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Boston-Cambridge-Newton, MA-NH"
+      }
+    },
+    {
+      "id": "m012",
+      "item_id": "m012",
+      "title": "Riverside-San Bernardino-Ontario, CA",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "40140",
+        "census_acs": {
+          "acs_geo_id": "310M700US40140",
+          "median_gross_rent_usd": 2006,
+          "median_household_income_usd": 91013,
+          "population": 4744214,
+          "rent_burden_30pct_plus_pct": 60.2,
+          "renter_households_30pct_plus": 287480,
+          "renter_households_computed": 477730,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 160.86,
+          "avg_monthly_kwh": 503.21,
+          "cents_per_kwh": 31.97,
+          "customers": 14217180,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "California",
+          "state_abbr": "CA"
+        },
+        "hud_fmr": {
+          "area_name": "Riverside-San Bernardino-Ontario, CA MSA",
+          "fmr_0br_usd": 1692,
+          "fmr_1br_usd": 1777,
+          "fmr_2br_usd": 2201,
+          "fmr_3br_usd": 2912,
+          "fmr_4br_usd": 3514,
+          "fmr_code": "METRO40140M40140",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m012",
+        "metro_name": "Riverside-San Bernardino-Ontario, CA",
+        "primary_state": "CA",
+        "region": "West",
+        "source_bytes": 1344,
+        "source_sha256": "f1bd8c4f542157b0f08e2318bd880bf17520a74af3040ecb17ef883fd5e54a16",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO40140M40140%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1344,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f1bd8c4f542157b0f08e2318bd880bf17520a74af3040ecb17ef883fd5e54a16",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO40140M40140%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Riverside-San Bernardino-Ontario, CA"
+      }
+    },
+    {
+      "id": "m013",
+      "item_id": "m013",
+      "title": "San Francisco-Oakland-Fremont, CA",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "41860",
+        "census_acs": {
+          "acs_geo_id": "310M700US41860",
+          "median_gross_rent_usd": 2435,
+          "median_household_income_usd": 135590,
+          "population": 4648486,
+          "rent_burden_30pct_plus_pct": 48.1,
+          "renter_households_30pct_plus": 364390,
+          "renter_households_computed": 757749,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 160.86,
+          "avg_monthly_kwh": 503.21,
+          "cents_per_kwh": 31.97,
+          "customers": 14217180,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "California",
+          "state_abbr": "CA"
+        },
+        "hud_fmr": {
+          "area_name": "San Francisco, CA HUD Metro FMR Area",
+          "fmr_0br_usd": 2485,
+          "fmr_1br_usd": 2977,
+          "fmr_2br_usd": 3604,
+          "fmr_3br_usd": 4604,
+          "fmr_4br_usd": 4772,
+          "fmr_code": "METRO41860MM7360",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m013",
+        "metro_name": "San Francisco-Oakland-Fremont, CA",
+        "primary_state": "CA",
+        "region": "West",
+        "source_bytes": 1340,
+        "source_sha256": "7d93584cfd45a604b117591c1984010b57c93c8a480d13d6d331ab134e764c8d",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41860MM7360%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1340,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "7d93584cfd45a604b117591c1984010b57c93c8a480d13d6d331ab134e764c8d",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41860MM7360%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "San Francisco-Oakland-Fremont, CA"
+      }
+    },
+    {
+      "id": "m014",
+      "item_id": "m014",
+      "title": "Detroit-Warren-Dearborn, MI",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "19820",
+        "census_acs": {
+          "acs_geo_id": "310M700US19820",
+          "median_gross_rent_usd": 1248,
+          "median_household_income_usd": 76403,
+          "population": 4400578,
+          "rent_burden_30pct_plus_pct": 52.7,
+          "renter_households_30pct_plus": 247279,
+          "renter_households_computed": 469078,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 119.31,
+          "avg_monthly_kwh": 618.21,
+          "cents_per_kwh": 19.3,
+          "customers": 4516367,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Michigan",
+          "state_abbr": "MI"
+        },
+        "hud_fmr": {
+          "area_name": "Detroit-Warren-Livonia, MI HUD Metro FMR Area",
+          "fmr_0br_usd": 1009,
+          "fmr_1br_usd": 1122,
+          "fmr_2br_usd": 1411,
+          "fmr_3br_usd": 1724,
+          "fmr_4br_usd": 1868,
+          "fmr_code": "METRO19820M19820",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m014",
+        "metro_name": "Detroit-Warren-Dearborn, MI",
+        "primary_state": "MI",
+        "region": "Midwest",
+        "source_bytes": 1349,
+        "source_sha256": "e3a81c1c875c49ece288ee541a3e2dd999497592809797dd11b0a5ea473251e3",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO19820M19820%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1349,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "e3a81c1c875c49ece288ee541a3e2dd999497592809797dd11b0a5ea473251e3",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO19820M19820%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Detroit-Warren-Dearborn, MI"
+      }
+    },
+    {
+      "id": "m015",
+      "item_id": "m015",
+      "title": "Seattle-Tacoma-Bellevue, WA",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "42660",
+        "census_acs": {
+          "acs_geo_id": "310M700US42660",
+          "median_gross_rent_usd": 2050,
+          "median_household_income_usd": 112388,
+          "population": 4145494,
+          "rent_burden_30pct_plus_pct": 50.3,
+          "renter_households_30pct_plus": 335582,
+          "renter_households_computed": 667040,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 113.68,
+          "avg_monthly_kwh": 955.45,
+          "cents_per_kwh": 11.9,
+          "customers": 3368978,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Washington",
+          "state_abbr": "WA"
+        },
+        "hud_fmr": {
+          "area_name": "Seattle-Bellevue, WA HUD Metro FMR Area",
+          "fmr_0br_usd": 2074,
+          "fmr_1br_usd": 2146,
+          "fmr_2br_usd": 2501,
+          "fmr_3br_usd": 3272,
+          "fmr_4br_usd": 3847,
+          "fmr_code": "METRO42660MM7600",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m015",
+        "metro_name": "Seattle-Tacoma-Bellevue, WA",
+        "primary_state": "WA",
+        "region": "West",
+        "source_bytes": 1343,
+        "source_sha256": "6f0771b69c82ab3d22afc1235e6c9a00e02d810be0973ec08772a673e74a6889",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO42660MM7600%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1343,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "6f0771b69c82ab3d22afc1235e6c9a00e02d810be0973ec08772a673e74a6889",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO42660MM7600%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Seattle-Tacoma-Bellevue, WA"
+      }
+    },
+    {
+      "id": "m016",
+      "item_id": "m016",
+      "title": "Minneapolis-St. Paul-Bloomington, MN-WI",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "33460",
+        "census_acs": {
+          "acs_geo_id": "310M700US33460",
+          "median_gross_rent_usd": 1444,
+          "median_household_income_usd": 97928,
+          "population": 3757952,
+          "rent_burden_30pct_plus_pct": 47.4,
+          "renter_households_30pct_plus": 205833,
+          "renter_households_computed": 434483,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 110.06,
+          "avg_monthly_kwh": 712.3,
+          "cents_per_kwh": 15.45,
+          "customers": 2581180,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Minnesota",
+          "state_abbr": "MN"
+        },
+        "hud_fmr": {
+          "area_name": "Minneapolis-St. Paul-Bloomington, MN-WI HUD Metro FMR Area",
+          "fmr_0br_usd": 1242,
+          "fmr_1br_usd": 1405,
+          "fmr_2br_usd": 1709,
+          "fmr_3br_usd": 2262,
+          "fmr_4br_usd": 2531,
+          "fmr_code": "METRO33460M33460",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m016",
+        "metro_name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+        "primary_state": "MN",
+        "region": "Midwest",
+        "source_bytes": 1362,
+        "source_sha256": "c0a56b555a1c88290803327b554f8fab3d9d85782719399e5e39b73fc024594b",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO33460M33460%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1362,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "c0a56b555a1c88290803327b554f8fab3d9d85782719399e5e39b73fc024594b",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO33460M33460%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Minneapolis-St. Paul-Bloomington, MN-WI"
+      }
+    },
+    {
+      "id": "m017",
+      "item_id": "m017",
+      "title": "Tampa-St. Petersburg-Clearwater, FL",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "45300",
+        "census_acs": {
+          "acs_geo_id": "310M700US45300",
+          "median_gross_rent_usd": 1776,
+          "median_household_income_usd": 78275,
+          "population": 3424560,
+          "rent_burden_30pct_plus_pct": 61.2,
+          "renter_households_30pct_plus": 254914,
+          "renter_households_computed": 416249,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 156.09,
+          "avg_monthly_kwh": 1104.13,
+          "cents_per_kwh": 14.14,
+          "customers": 10443373,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Florida",
+          "state_abbr": "FL"
+        },
+        "hud_fmr": {
+          "area_name": "Tampa-St. Petersburg-Clearwater, FL MSA",
+          "fmr_0br_usd": 1593,
+          "fmr_1br_usd": 1696,
+          "fmr_2br_usd": 1977,
+          "fmr_3br_usd": 2527,
+          "fmr_4br_usd": 3077,
+          "fmr_code": "METRO45300M45300",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m017",
+        "metro_name": "Tampa-St. Petersburg-Clearwater, FL",
+        "primary_state": "FL",
+        "region": "South",
+        "source_bytes": 1343,
+        "source_sha256": "cbe05d81e7de17e957db4dfc842872ea323776902cb327363590547d43e73476",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO45300M45300%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1343,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "cbe05d81e7de17e957db4dfc842872ea323776902cb327363590547d43e73476",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO45300M45300%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Tampa-St. Petersburg-Clearwater, FL"
+      }
+    },
+    {
+      "id": "m018",
+      "item_id": "m018",
+      "title": "San Diego-Chula Vista-Carlsbad, CA",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "41740",
+        "census_acs": {
+          "acs_geo_id": "310M700US41740",
+          "median_gross_rent_usd": 2336,
+          "median_household_income_usd": 109132,
+          "population": 3298799,
+          "rent_burden_30pct_plus_pct": 58.3,
+          "renter_households_30pct_plus": 301352,
+          "renter_households_computed": 517260,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 160.86,
+          "avg_monthly_kwh": 503.21,
+          "cents_per_kwh": 31.97,
+          "customers": 14217180,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "California",
+          "state_abbr": "CA"
+        },
+        "hud_fmr": {
+          "area_name": "San Diego-Chula Vista-Carlsbad, CA MSA",
+          "fmr_0br_usd": 2288,
+          "fmr_1br_usd": 2459,
+          "fmr_2br_usd": 3001,
+          "fmr_3br_usd": 3998,
+          "fmr_4br_usd": 4845,
+          "fmr_code": "METRO41740M41740",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m018",
+        "metro_name": "San Diego-Chula Vista-Carlsbad, CA",
+        "primary_state": "CA",
+        "region": "West",
+        "source_bytes": 1342,
+        "source_sha256": "354664aafed219bbb094b1c054587f2de5a564ffda010cc8364522e67c2def30",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41740M41740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1342,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "354664aafed219bbb094b1c054587f2de5a564ffda010cc8364522e67c2def30",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41740M41740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "San Diego-Chula Vista-Carlsbad, CA"
+      }
+    },
+    {
+      "id": "m019",
+      "item_id": "m019",
+      "title": "Denver-Aurora-Centennial, CO",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "19740",
+        "census_acs": {
+          "acs_geo_id": "310M700US19740",
+          "median_gross_rent_usd": 1943,
+          "median_household_income_usd": 108046,
+          "population": 3050512,
+          "rent_burden_30pct_plus_pct": 51.4,
+          "renter_households_30pct_plus": 225968,
+          "renter_households_computed": 439209,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 100.57,
+          "avg_monthly_kwh": 674.22,
+          "cents_per_kwh": 14.92,
+          "customers": 2557732,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Colorado",
+          "state_abbr": "CO"
+        },
+        "hud_fmr": {
+          "area_name": "Denver-Aurora-Centennial, CO MSA",
+          "fmr_0br_usd": 1643,
+          "fmr_1br_usd": 1754,
+          "fmr_2br_usd": 2089,
+          "fmr_3br_usd": 2734,
+          "fmr_4br_usd": 3049,
+          "fmr_code": "METRO19740M19740",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m019",
+        "metro_name": "Denver-Aurora-Centennial, CO",
+        "primary_state": "CO",
+        "region": "West",
+        "source_bytes": 1336,
+        "source_sha256": "bfb69cbeabcb4f7f37e949205498451e85f903068cb003f743cd5d6726b5a60b",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO19740M19740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1336,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "bfb69cbeabcb4f7f37e949205498451e85f903068cb003f743cd5d6726b5a60b",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO19740M19740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Denver-Aurora-Centennial, CO"
+      }
+    },
+    {
+      "id": "m020",
+      "item_id": "m020",
+      "title": "Orlando-Kissimmee-Sanford, FL",
+      "category": "mid",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "36740",
+        "census_acs": {
+          "acs_geo_id": "310M700US36740",
+          "median_gross_rent_usd": 1877,
+          "median_household_income_usd": 81044,
+          "population": 2940513,
+          "rent_burden_30pct_plus_pct": 62.1,
+          "renter_households_30pct_plus": 245266,
+          "renter_households_computed": 395054,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 156.09,
+          "avg_monthly_kwh": 1104.13,
+          "cents_per_kwh": 14.14,
+          "customers": 10443373,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Florida",
+          "state_abbr": "FL"
+        },
+        "hud_fmr": {
+          "area_name": "Orlando-Kissimmee-Sanford, FL MSA",
+          "fmr_0br_usd": 1650,
+          "fmr_1br_usd": 1731,
+          "fmr_2br_usd": 1972,
+          "fmr_3br_usd": 2476,
+          "fmr_4br_usd": 2924,
+          "fmr_code": "METRO36740M36740",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m020",
+        "metro_name": "Orlando-Kissimmee-Sanford, FL",
+        "primary_state": "FL",
+        "region": "South",
+        "source_bytes": 1337,
+        "source_sha256": "d690bbcd8c3d81aa21cc6aab558234031200a5edbff5fb3898b635a6ee624550",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO36740M36740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1337,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "d690bbcd8c3d81aa21cc6aab558234031200a5edbff5fb3898b635a6ee624550",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO36740M36740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Orlando-Kissimmee-Sanford, FL"
+      }
+    },
+    {
+      "id": "m021",
+      "item_id": "m021",
+      "title": "Charlotte-Concord-Gastonia, NC-SC",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "16740",
+        "census_acs": {
+          "acs_geo_id": "310M700US16740",
+          "median_gross_rent_usd": 1594,
+          "median_household_income_usd": 85938,
+          "population": 2883370,
+          "rent_burden_30pct_plus_pct": 49.9,
+          "renter_households_30pct_plus": 180002,
+          "renter_households_computed": 360469,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 143.5,
+          "avg_monthly_kwh": 1015.32,
+          "cents_per_kwh": 14.13,
+          "customers": 5067762,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "North Carolina",
+          "state_abbr": "NC"
+        },
+        "hud_fmr": {
+          "area_name": "Charlotte-Concord-Gastonia, NC-SC HUD Metro FMR Area",
+          "fmr_0br_usd": 1469,
+          "fmr_1br_usd": 1538,
+          "fmr_2br_usd": 1686,
+          "fmr_3br_usd": 2076,
+          "fmr_4br_usd": 2637,
+          "fmr_code": "METRO16740M16740",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m021",
+        "metro_name": "Charlotte-Concord-Gastonia, NC-SC",
+        "primary_state": "NC",
+        "region": "South",
+        "source_bytes": 1356,
+        "source_sha256": "30073b026e47a91378647439fc70009afcbec0965e64a91dd30f55b4d359ed51",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO16740M16740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1356,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "30073b026e47a91378647439fc70009afcbec0965e64a91dd30f55b4d359ed51",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO16740M16740%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Charlotte-Concord-Gastonia, NC-SC"
+      }
+    },
+    {
+      "id": "m022",
+      "item_id": "m022",
+      "title": "Baltimore-Columbia-Towson, MD",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "12580",
+        "census_acs": {
+          "acs_geo_id": "310M700US12580",
+          "median_gross_rent_usd": 1633,
+          "median_household_income_usd": 98666,
+          "population": 2859024,
+          "rent_burden_30pct_plus_pct": 52.1,
+          "renter_households_30pct_plus": 187235,
+          "renter_households_computed": 359483,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 165.87,
+          "avg_monthly_kwh": 928.84,
+          "cents_per_kwh": 17.86,
+          "customers": 2451753,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Maryland",
+          "state_abbr": "MD"
+        },
+        "hud_fmr": {
+          "area_name": "Baltimore-Columbia-Towson, MD MSA",
+          "fmr_0br_usd": 1362,
+          "fmr_1br_usd": 1511,
+          "fmr_2br_usd": 1857,
+          "fmr_3br_usd": 2358,
+          "fmr_4br_usd": 2611,
+          "fmr_code": "METRO12580M12580",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m022",
+        "metro_name": "Baltimore-Columbia-Towson, MD",
+        "primary_state": "MD",
+        "region": "South",
+        "source_bytes": 1337,
+        "source_sha256": "3987873dd9e2fc96702089a88f5a96f4b06c24d94e55630a41118467d6ab23d3",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO12580M12580%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1337,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3987873dd9e2fc96702089a88f5a96f4b06c24d94e55630a41118467d6ab23d3",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO12580M12580%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Baltimore-Columbia-Towson, MD"
+      }
+    },
+    {
+      "id": "m023",
+      "item_id": "m023",
+      "title": "St. Louis, MO-IL",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "41180",
+        "census_acs": {
+          "acs_geo_id": "310M700US41180",
+          "median_gross_rent_usd": 1154,
+          "median_household_income_usd": 81679,
+          "population": 2809527,
+          "rent_burden_30pct_plus_pct": 45.8,
+          "renter_households_30pct_plus": 147543,
+          "renter_households_computed": 322043,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 129.18,
+          "avg_monthly_kwh": 1000.57,
+          "cents_per_kwh": 12.91,
+          "customers": 2933914,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Missouri",
+          "state_abbr": "MO"
+        },
+        "hud_fmr": {
+          "area_name": "St. Louis, MO-IL HUD Metro FMR Area",
+          "fmr_0br_usd": 955,
+          "fmr_1br_usd": 995,
+          "fmr_2br_usd": 1218,
+          "fmr_3br_usd": 1568,
+          "fmr_4br_usd": 1812,
+          "fmr_code": "METRO41180M41180",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m023",
+        "metro_name": "St. Louis, MO-IL",
+        "primary_state": "MO",
+        "region": "Midwest",
+        "source_bytes": 1337,
+        "source_sha256": "a9e0e370f697eca366f85d869a1766abd970e182e279cc2f90e9718b28f4ee7d",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41180M41180%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1337,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "a9e0e370f697eca366f85d869a1766abd970e182e279cc2f90e9718b28f4ee7d",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41180M41180%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "St. Louis, MO-IL"
+      }
+    },
+    {
+      "id": "m024",
+      "item_id": "m024",
+      "title": "San Antonio-New Braunfels, TX",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "41700",
+        "census_acs": {
+          "acs_geo_id": "310M700US41700",
+          "median_gross_rent_usd": 1422,
+          "median_household_income_usd": 78112,
+          "population": 2763006,
+          "rent_burden_30pct_plus_pct": 54.9,
+          "renter_households_30pct_plus": 192034,
+          "renter_households_computed": 349895,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 163.72,
+          "avg_monthly_kwh": 1096.15,
+          "cents_per_kwh": 14.94,
+          "customers": 12547863,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Texas",
+          "state_abbr": "TX"
+        },
+        "hud_fmr": {
+          "area_name": "San Antonio-New Braunfels, TX HUD Metro FMR Area",
+          "fmr_0br_usd": 1077,
+          "fmr_1br_usd": 1177,
+          "fmr_2br_usd": 1426,
+          "fmr_3br_usd": 1830,
+          "fmr_4br_usd": 2132,
+          "fmr_code": "METRO41700M41700",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m024",
+        "metro_name": "San Antonio-New Braunfels, TX",
+        "primary_state": "TX",
+        "region": "South",
+        "source_bytes": 1352,
+        "source_sha256": "4a66a37c7fd141352506aef6fec21082ffc89a70f7e752b222b5c7bf7b513f4d",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41700M41700%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1352,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "4a66a37c7fd141352506aef6fec21082ffc89a70f7e752b222b5c7bf7b513f4d",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO41700M41700%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "San Antonio-New Braunfels, TX"
+      }
+    },
+    {
+      "id": "m025",
+      "item_id": "m025",
+      "title": "Austin-Round Rock-San Marcos, TX",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "12420",
+        "census_acs": {
+          "acs_geo_id": "310M700US12420",
+          "median_gross_rent_usd": 1784,
+          "median_household_income_usd": 99897,
+          "population": 2550637,
+          "rent_burden_30pct_plus_pct": 49.7,
+          "renter_households_30pct_plus": 218426,
+          "renter_households_computed": 439484,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 163.72,
+          "avg_monthly_kwh": 1096.15,
+          "cents_per_kwh": 14.94,
+          "customers": 12547863,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Texas",
+          "state_abbr": "TX"
+        },
+        "hud_fmr": {
+          "area_name": "Austin-Round Rock-San Marcos, TX MSA",
+          "fmr_0br_usd": 1474,
+          "fmr_1br_usd": 1562,
+          "fmr_2br_usd": 1852,
+          "fmr_3br_usd": 2347,
+          "fmr_4br_usd": 2760,
+          "fmr_code": "METRO12420M12420",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m025",
+        "metro_name": "Austin-Round Rock-San Marcos, TX",
+        "primary_state": "TX",
+        "region": "South",
+        "source_bytes": 1340,
+        "source_sha256": "74e6ee85a8550aab6cd6c1e06fe6fc62c97ed3ba429deca8e0783eae4f3ce471",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO12420M12420%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1340,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "74e6ee85a8550aab6cd6c1e06fe6fc62c97ed3ba429deca8e0783eae4f3ce471",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO12420M12420%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Austin-Round Rock-San Marcos, TX"
+      }
+    },
+    {
+      "id": "m026",
+      "item_id": "m026",
+      "title": "Portland-Vancouver-Hillsboro, OR-WA",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "38900",
+        "census_acs": {
+          "acs_geo_id": "310M700US38900",
+          "median_gross_rent_usd": 1767,
+          "median_household_income_usd": 98994,
+          "population": 2537070,
+          "rent_burden_30pct_plus_pct": 51.6,
+          "renter_households_30pct_plus": 197616,
+          "renter_households_computed": 382647,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 129.62,
+          "avg_monthly_kwh": 881.85,
+          "cents_per_kwh": 14.7,
+          "customers": 1868012,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Oregon",
+          "state_abbr": "OR"
+        },
+        "hud_fmr": {
+          "area_name": "Portland-Vancouver-Hillsboro, OR-WA MSA",
+          "fmr_0br_usd": 1570,
+          "fmr_1br_usd": 1677,
+          "fmr_2br_usd": 1922,
+          "fmr_3br_usd": 2619,
+          "fmr_4br_usd": 3109,
+          "fmr_code": "METRO38900M38900",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m026",
+        "metro_name": "Portland-Vancouver-Hillsboro, OR-WA",
+        "primary_state": "OR",
+        "region": "West",
+        "source_bytes": 1343,
+        "source_sha256": "fe9b55cf22e870c60e3d7331112512e6d1d90ec347873adda406a7f979b804ab",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38900M38900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1343,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "fe9b55cf22e870c60e3d7331112512e6d1d90ec347873adda406a7f979b804ab",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38900M38900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Portland-Vancouver-Hillsboro, OR-WA"
+      }
+    },
+    {
+      "id": "m027",
+      "item_id": "m027",
+      "title": "Sacramento-Roseville-Folsom, CA",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "40900",
+        "census_acs": {
+          "acs_geo_id": "310M700US40900",
+          "median_gross_rent_usd": 1904,
+          "median_household_income_usd": 98775,
+          "population": 2463127,
+          "rent_burden_30pct_plus_pct": 57.1,
+          "renter_households_30pct_plus": 175699,
+          "renter_households_computed": 307509,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 160.86,
+          "avg_monthly_kwh": 503.21,
+          "cents_per_kwh": 31.97,
+          "customers": 14217180,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "California",
+          "state_abbr": "CA"
+        },
+        "hud_fmr": {
+          "area_name": "Sacramento--Roseville--Arden-Arcade, CA HUD Metro FMR Area",
+          "fmr_0br_usd": 1748,
+          "fmr_1br_usd": 1832,
+          "fmr_2br_usd": 2255,
+          "fmr_3br_usd": 3002,
+          "fmr_4br_usd": 3460,
+          "fmr_code": "METRO40900M40900",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m027",
+        "metro_name": "Sacramento-Roseville-Folsom, CA",
+        "primary_state": "CA",
+        "region": "West",
+        "source_bytes": 1362,
+        "source_sha256": "172abaa20f1055ed1c4ec0e6733c1d041ab9d39494499d6bfdebc13029dff2c8",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO40900M40900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1362,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "172abaa20f1055ed1c4ec0e6733c1d041ab9d39494499d6bfdebc13029dff2c8",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO40900M40900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Sacramento-Roseville-Folsom, CA"
+      }
+    },
+    {
+      "id": "m028",
+      "item_id": "m028",
+      "title": "Pittsburgh, PA",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "38300",
+        "census_acs": {
+          "acs_geo_id": "310M700US38300",
+          "median_gross_rent_usd": 1083,
+          "median_household_income_usd": 77214,
+          "population": 2429917,
+          "rent_burden_30pct_plus_pct": 44.9,
+          "renter_households_30pct_plus": 129243,
+          "renter_households_computed": 287765,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 145.17,
+          "avg_monthly_kwh": 817.17,
+          "cents_per_kwh": 17.77,
+          "customers": 5534580,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Pennsylvania",
+          "state_abbr": "PA"
+        },
+        "hud_fmr": {
+          "area_name": "Pittsburgh, PA HUD Metro FMR Area",
+          "fmr_0br_usd": 1001,
+          "fmr_1br_usd": 1077,
+          "fmr_2br_usd": 1299,
+          "fmr_3br_usd": 1661,
+          "fmr_4br_usd": 1789,
+          "fmr_code": "METRO38300M38300",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m028",
+        "metro_name": "Pittsburgh, PA",
+        "primary_state": "PA",
+        "region": "Northeast",
+        "source_bytes": 1337,
+        "source_sha256": "96683909f449039ce433be7beaeb685535b346db90a295a65bd4eb425768c510",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38300M38300%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1337,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "96683909f449039ce433be7beaeb685535b346db90a295a65bd4eb425768c510",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38300M38300%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Pittsburgh, PA"
+      }
+    },
+    {
+      "id": "m029",
+      "item_id": "m029",
+      "title": "Las Vegas-Henderson-North Las Vegas, NV",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "29820",
+        "census_acs": {
+          "acs_geo_id": "310M700US29820",
+          "median_gross_rent_usd": 1739,
+          "median_household_income_usd": 80028,
+          "population": 2398871,
+          "rent_burden_30pct_plus_pct": 59.9,
+          "renter_households_30pct_plus": 214852,
+          "renter_households_computed": 358759,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 139.39,
+          "avg_monthly_kwh": 929.51,
+          "cents_per_kwh": 15,
+          "customers": 1311755,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Nevada",
+          "state_abbr": "NV"
+        },
+        "hud_fmr": {
+          "area_name": "Las Vegas-Henderson-North Las Vegas, NV MSA",
+          "fmr_0br_usd": 1333,
+          "fmr_1br_usd": 1478,
+          "fmr_2br_usd": 1735,
+          "fmr_3br_usd": 2413,
+          "fmr_4br_usd": 2764,
+          "fmr_code": "METRO29820M29820",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m029",
+        "metro_name": "Las Vegas-Henderson-North Las Vegas, NV",
+        "primary_state": "NV",
+        "region": "West",
+        "source_bytes": 1347,
+        "source_sha256": "131c3d4a91a3700cfa8629962ae0037ded0b39cbbd0f414119bd6690c3bb4e8c",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO29820M29820%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1347,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "131c3d4a91a3700cfa8629962ae0037ded0b39cbbd0f414119bd6690c3bb4e8c",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO29820M29820%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Las Vegas-Henderson-North Las Vegas, NV"
+      }
+    },
+    {
+      "id": "m030",
+      "item_id": "m030",
+      "title": "Cincinnati, OH-KY-IN",
+      "category": "final",
+      "built": true,
+      "builder": "~atlas-curator",
+      "part": {
+        "attested_original": true,
+        "cbsa_code": "17140",
+        "census_acs": {
+          "acs_geo_id": "310M700US17140",
+          "median_gross_rent_usd": 1203,
+          "median_household_income_usd": 81489,
+          "population": 2304804,
+          "rent_burden_30pct_plus_pct": 49.5,
+          "renter_households_30pct_plus": 135122,
+          "renter_households_computed": 272982,
+          "year": 2024
+        },
+        "eia_electricity": {
+          "avg_monthly_bill_usd": 135.16,
+          "avg_monthly_kwh": 845.54,
+          "cents_per_kwh": 15.99,
+          "customers": 5142108,
+          "geography_note": "State-level EIA residential average for primary state",
+          "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+          "state": "Ohio",
+          "state_abbr": "OH"
+        },
+        "hud_fmr": {
+          "area_name": "Cincinnati, OH-KY-IN HUD Metro FMR Area",
+          "fmr_0br_usd": 958,
+          "fmr_1br_usd": 1051,
+          "fmr_2br_usd": 1353,
+          "fmr_3br_usd": 1785,
+          "fmr_4br_usd": 1976,
+          "fmr_code": "METRO17140M17140",
+          "fy": 2026
+        },
+        "licence": "CC0-1.0",
+        "metro_id": "m030",
+        "metro_name": "Cincinnati, OH-KY-IN",
+        "primary_state": "OH",
+        "region": "Midwest",
+        "source_bytes": 1343,
+        "source_sha256": "f5cec93ec79abd15786f5517cd26fd55eb22ad502b2d311fa08a762ba7c62530",
+        "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO17140M17140%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+        "sources": {
+          "census_acs_b01003": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 240811,
+            "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+            "fetch_date": "2026-12-06",
+            "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+          },
+          "census_acs_b19013": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 224344,
+            "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+          },
+          "census_acs_b25064": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 198370,
+            "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+            "fetch_date": "2026-12-06",
+            "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+          },
+          "census_acs_b25070": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 973896,
+            "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+            "fetch_date": "2026-12-06",
+            "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+          },
+          "census_acs_geos": {
+            "agency": "U.S. Census Bureau",
+            "bytes": 1065169,
+            "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+            "fetch_date": "2026-12-06",
+            "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+            "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+          },
+          "eia_electricity": {
+            "agency": "U.S. Energy Information Administration (EIA)",
+            "bytes": 14737,
+            "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+            "fetch_date": "2026-12-06",
+            "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+            "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+          },
+          "hud_fmr": {
+            "agency": "U.S. Department of Housing and Urban Development (HUD)",
+            "bytes": 1343,
+            "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+            "fetch_date": "2026-12-06",
+            "sha256": "f5cec93ec79abd15786f5517cd26fd55eb22ad502b2d311fa08a762ba7c62530",
+            "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO17140M17140%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+          }
+        },
+        "title": "Cincinnati, OH-KY-IN"
+      }
+    }
+  ]
+}

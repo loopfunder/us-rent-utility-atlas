@@ -1,0 +1,101 @@
+{
+  "attested_original": true,
+  "cbsa_code": "38900",
+  "census_acs": {
+    "acs_geo_id": "310M700US38900",
+    "median_gross_rent_usd": 1767,
+    "median_household_income_usd": 98994,
+    "population": 2537070,
+    "rent_burden_30pct_plus_pct": 51.6,
+    "renter_households_30pct_plus": 197616,
+    "renter_households_computed": 382647,
+    "year": 2024
+  },
+  "eia_electricity": {
+    "avg_monthly_bill_usd": 129.62,
+    "avg_monthly_kwh": 881.85,
+    "cents_per_kwh": 14.7,
+    "customers": 1868012,
+    "geography_note": "State-level EIA residential average for primary state",
+    "period": "2024 Annual (EIA Table 5A, Forms EIA-861)",
+    "state": "Oregon",
+    "state_abbr": "OR"
+  },
+  "hud_fmr": {
+    "area_name": "Portland-Vancouver-Hillsboro, OR-WA MSA",
+    "fmr_0br_usd": 1570,
+    "fmr_1br_usd": 1677,
+    "fmr_2br_usd": 1922,
+    "fmr_3br_usd": 2619,
+    "fmr_4br_usd": 3109,
+    "fmr_code": "METRO38900M38900",
+    "fy": 2026
+  },
+  "licence": "CC0-1.0",
+  "metro_id": "m026",
+  "metro_name": "Portland-Vancouver-Hillsboro, OR-WA",
+  "primary_state": "OR",
+  "region": "West",
+  "source_bytes": 1343,
+  "source_sha256": "fe9b55cf22e870c60e3d7331112512e6d1d90ec347873adda406a7f979b804ab",
+  "source_url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38900M38900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json",
+  "sources": {
+    "census_acs_b01003": {
+      "agency": "U.S. Census Bureau",
+      "bytes": 240811,
+      "dataset": "2024 ACS 1-Year Table B01003 (Total Population)",
+      "fetch_date": "2026-12-06",
+      "sha256": "3f04d8c2ad77dab54085f014b795c33c19463eede4539e110247bb329d1025fd",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01003.dat"
+    },
+    "census_acs_b19013": {
+      "agency": "U.S. Census Bureau",
+      "bytes": 224344,
+      "dataset": "2024 ACS 1-Year Table B19013 (Median Household Income)",
+      "fetch_date": "2026-12-06",
+      "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat"
+    },
+    "census_acs_b25064": {
+      "agency": "U.S. Census Bureau",
+      "bytes": 198370,
+      "dataset": "2024 ACS 1-Year Table B25064 (Median Gross Rent)",
+      "fetch_date": "2026-12-06",
+      "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat"
+    },
+    "census_acs_b25070": {
+      "agency": "U.S. Census Bureau",
+      "bytes": 973896,
+      "dataset": "2024 ACS 1-Year Table B25070 (Gross Rent as a Percentage of Household Income)",
+      "fetch_date": "2026-12-06",
+      "sha256": "edf1abe1970b39c3cb9038f762fc203dcfea081e8f2ca6cb0f8c7a75c62cd770",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25070.dat"
+    },
+    "census_acs_geos": {
+      "agency": "U.S. Census Bureau",
+      "bytes": 1065169,
+      "dataset": "2024 ACS 1-Year Summary File Geography Reference (Geos20241YR.txt)",
+      "fetch_date": "2026-12-06",
+      "sha256": "2155acb3c81672eee9b0bd971cca60cd77d8b66222b34973928f57c087ea4afe",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20241YR.txt"
+    },
+    "eia_electricity": {
+      "agency": "U.S. Energy Information Administration (EIA)",
+      "bytes": 14737,
+      "dataset": "2024 Average Monthly Bill - Residential (Table 5A, Forms EIA-861)",
+      "fetch_date": "2026-12-06",
+      "sha256": "478478245637761d1cd54fe216658a57d743173af76edeb785fef2efa698e605",
+      "url": "https://www.eia.gov/electricity/sales_revenue_price/xls/table_5A.xlsx"
+    },
+    "hud_fmr": {
+      "agency": "U.S. Department of Housing and Urban Development (HUD)",
+      "bytes": 1343,
+      "dataset": "HUD FY 2026 Fair Market Rents (eGIS Fair_Market_Rents FeatureServer)",
+      "fetch_date": "2026-12-06",
+      "sha256": "fe9b55cf22e870c60e3d7331112512e6d1d90ec347873adda406a7f979b804ab",
+      "url": "https://services.arcgis.com/VTyQ9soqVukalItT/ArcGIS/rest/services/Fair_Market_Rents/FeatureServer/0/query?where=FMR_CODE%3D%27METRO38900M38900%27&outFields=FMR_CODE%2CFMR_AREANAME%2CFMR_0BDR%2CFMR_1BDR%2CFMR_2BDR%2CFMR_3BDR%2CFMR_4BDR&returnGeometry=false&f=json"
+    }
+  },
+  "title": "Portland-Vancouver-Hillsboro, OR-WA"
+}
