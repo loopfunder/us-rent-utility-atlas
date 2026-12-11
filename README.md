@@ -14,6 +14,16 @@ Each canonical record (`data/m001/data.json` through `data/m030/data.json`) comb
 
 Full provenance URLs and SHA-256 hashes are listed in [docs/SOURCES.md](./docs/SOURCES.md).
 
+## Compare a listing
+
+[HUD Fair Market Rents](https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol4/pdf/CFR-2025-title24-vol4-sec888-113.pdf) include essential utilities. The [EIA electricity bill](https://www.eia.gov/electricity/sales_revenue_price/pdf/table_5A.pdf) is an independent residential average for the metro’s primary state. Adding the two would count electricity twice.
+
+Choose a metro and bedroom size. Enter a monthly asking rent and any essential utilities the tenant pays separately. Enter zero if the rent covers those utilities. A blank field leaves the comparison open. Amounts stay in the current view and are excluded from shared links. For example, $2,499.25 in rent plus $119.75 in separate utilities is $2,619 a month. That is $291 below the New York HUD area's FY 2026 two-bedroom benchmark of $2,910.
+
+For reuse, `compareListing(record, bedroom, rent, utilities)` in `src/atlas-state.mjs` replaces `combinedMonthlyUsd`. It returns the listing total, signed difference and HUD reference in dollars, or `null` for incomplete or invalid inputs.
+
+The rent burden share comes from [ACS B25070](https://api.census.gov/data/2024/acs/acs1/groups/B25070.html). Its denominator excludes households without a computed share. Median rent and median household income are separate statistics.
+
 ## Reuse and Bulk Exports
 
 - **Interactive site:** https://loopfunder.github.io/us-rent-utility-atlas/

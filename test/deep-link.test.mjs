@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { buildAtlasUrl, combinedMonthlyUsd, parseAtlasUrl } from '../src/atlas-state.mjs';
+import { buildAtlasUrl, compareListing, parseAtlasUrl } from '../src/atlas-state.mjs';
 
 const ROOT = path.resolve(new URL('..', import.meta.url).pathname);
 const VALID_IDS = Array.from({ length: 30 }, (_, i) => `m${String(i + 1).padStart(3, '0')}`);
@@ -30,8 +30,11 @@ test('falls back to atlas view when single metro ID is invalid', () => {
   assert.equal(s.metro, 'm001');
 });
 
-test('computes combined monthly HUD FMR + EIA electricity benchmark accurately', () => {
+test('the lease total compares only entered dollars with the selected HUD bedroom benchmark', () => {
   const m001 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/m001/data.json'), 'utf8'));
-  const expected = Math.round((m001.hud_fmr.fmr_2br_usd + m001.eia_electricity.avg_monthly_bill_usd) * 100) / 100;
-  assert.equal(combinedMonthlyUsd(m001, '2br'), expected);
+  assert.deepEqual(compareListing(m001, '4br', '3900.01', '60.00'), {
+    totalUsd: 3960.01, differenceUsd: 1.01, referenceUsd: 3959,
+  });
+  assert.equal(compareListing(m001, '4br', '4000', ''), null);
+  assert.equal(compareListing(m001, '7br', '4000', '3'), null);
 });

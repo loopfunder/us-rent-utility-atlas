@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="metro-title"><title id="metro-title">Pittsburgh, PA · FY 2026 rent and 2024 utility benchmarks</title>
   <rect width="480" height="360" fill="#f7f6f2"/>
   <rect width="480" height="92" fill="#0f2b38"/>
   <rect x="356" y="20" width="104" height="52" rx="8" fill="#173e50" stroke="#2f667d" stroke-width="1.2"/>
-  <text x="408" y="38" text-anchor="middle" fill="#8ed6ce" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.5">2BR + ELEC</text>
-  <text x="408" y="61" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="18" font-weight="700">$1,444</text>
+  <text x="408" y="38" text-anchor="middle" fill="#8ed6ce" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.5">2BR HUD FMR</text>
+  <text x="408" y="61" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="18" font-weight="700">$1,299</text>
   <text x="22" y="27" fill="#8ed6ce" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6">M028 · NORTHEAST · CBSA 38300</text>
   <text x="22" y="55" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="19" font-weight="700">Pittsburgh, PA</text>
-  <text x="22" y="77" fill="#c9d9e0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="500">Pittsburgh, PA · Pop. 2.43M</text>
+  <text x="22" y="77" fill="#c9d9e0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="500">Population 2.43M · 2024 Census ACS</text>
   <rect x="20" y="106" width="440" height="196" rx="10" fill="#ffffff" stroke="#dfddd6" stroke-width="1.5"/>
   <text x="36" y="124" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">FEDERAL BENCHMARKS</text>
-  <circle cx="385" cy="120" r="4" fill="#0d7377"/>
+  <circle cx="321" cy="120" r="4" fill="#0d7377"/>
   <text x="444" y="124" text-anchor="end" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">HUD · CENSUS · EIA</text>
-  <text x="36" y="148" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">HUD FY 2026 FMR (1BR / 2BR)</text>
-  <text x="444" y="148" text-anchor="end" fill="#0f2b38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700">$1,077 / $1,299</text>
+  <text x="36" y="148" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">HUD FY26 · Studio / 1BR</text>
+  <text x="444" y="148" text-anchor="end" fill="#0f2b38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700">$1,001 / $1,077</text>
   <line x1="36" y1="159" x2="444" y2="159" stroke="#eeece6" stroke-width="1"/>
-  <text x="36" y="179" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">HUD FY 2026 FMR (0BR / 3BR)</text>
-  <text x="444" y="179" text-anchor="end" fill="#0f2b38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700">$1,001 / $1,661</text>
+  <text x="36" y="179" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">HUD FY26 · 3BR / 4BR</text>
+  <text x="444" y="179" text-anchor="end" fill="#0f2b38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700">$1,661 / $1,789</text>
   <line x1="36" y1="190" x2="444" y2="190" stroke="#eeece6" stroke-width="1"/>
-  <text x="36" y="210" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">Census 2024 Median Gross Rent</text>
+  <text x="36" y="210" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">Census 2024 · Median gross rent</text>
   <text x="444" y="210" text-anchor="end" fill="#0f2b38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700">$1,083/mo</text>
   <line x1="36" y1="221" x2="444" y2="221" stroke="#eeece6" stroke-width="1"/>
-  <text x="36" y="241" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">Rent-Burdened (&gt;=30% Income)</text>
+  <text x="36" y="241" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">Rent burden (≥30%)</text>
   <text x="444" y="241" text-anchor="end" fill="#0f2b38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700">44.9% · Med. Inc $77,214</text>
   <line x1="36" y1="252" x2="444" y2="252" stroke="#eeece6" stroke-width="1"/>
-  <text x="36" y="272" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">EIA 2024 Elec (PA state avg)</text>
+  <text x="36" y="272" fill="#4b5563" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">EIA 2024 · PA electricity</text>
   <text x="444" y="272" text-anchor="end" fill="#0f2b38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700">17.77¢/kWh · $145.17/mo</text>
   <rect x="20" y="314" width="440" height="32" rx="7" fill="#efeae0" stroke="#d5ccb8" stroke-width="1"/>
   <text x="240" y="334" text-anchor="middle" fill="#3a3323" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="600">US Metro Rent &amp; Utility Atlas · Verified Public Federal Data · CC0-1.0</text>

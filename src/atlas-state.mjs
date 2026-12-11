@@ -67,14 +67,17 @@ export function buildAtlasUrl(state, baseHref = '') {
   return qs ? `${cleanBase}?${qs}` : cleanBase || './';
 }
 
-export function combinedMonthlyUsd(record, bedroom = '2br') {
-  const fmrMap = {
-    '0br': record.hud_fmr.fmr_0br_usd,
-    '1br': record.hud_fmr.fmr_1br_usd,
-    '2br': record.hud_fmr.fmr_2br_usd,
-    '3br': record.hud_fmr.fmr_3br_usd,
-    '4br': record.hud_fmr.fmr_4br_usd,
+// A HUD FMR already includes essential utilities. Compare a particular listing
+// with that benchmark, using only charges the reader supplies, in whole cents.
+export function compareListing(record, bedroom, rent, utilities) {
+  const referenceUsd = record.hud_fmr['fmr_' + bedroom + '_usd'];
+  if (!Number.isFinite(referenceUsd)) return null;
+  const cents = (value) => {
+    const amount = String(value).trim();
+    if (!/^(?:\d+(?:\.\d{0,2})?|\.\d{1,2})$/.test(amount)) return NaN;
+    return Math.round(Number(amount) * 100);
   };
-  const rent = fmrMap[bedroom] ?? record.hud_fmr.fmr_2br_usd;
-  return Math.round((rent + record.eia_electricity.avg_monthly_bill_usd) * 100) / 100;
+  const total = cents(rent) + cents(utilities);
+  if (!Number.isSafeInteger(total)) return null;
+  return { totalUsd: total / 100, differenceUsd: (total - referenceUsd * 100) / 100, referenceUsd };
 }
