@@ -4,67 +4,54 @@ export const DEFAULT_COMPARE_IDS = Object.freeze(['m001', 'm002', 'm003', 'm025'
 export const MAX_COMPARE = 6;
 export const METRO_ID_RE = /^m\d{3}$/;
 
-export function parseAtlasUrl(search, validIds = null) {
+export const REGIONS = Object.freeze(['All', 'Northeast', 'Midwest', 'South', 'West']);
+export const SORT_KEYS = Object.freeze(['population', 'fmr', 'acs_rent', 'burden', 'elec_rate', 'elec_bill']);
+
+export function parseAtlasUrl(search, validIds = null, validStates = null) {
   const params = new URLSearchParams(search || '');
-  const validSet = validIds ? new Set(validIds) : null;
-  const isKnown = (id) => METRO_ID_RE.test(id) && (!validSet || validSet.has(id));
-
-  const rawView = (params.get('view') || '').toLowerCase();
-  const rawMetro = (params.get('metro') || '').toLowerCase();
-  const rawMetros = (params.get('metros') || '')
-    .split(',')
-    .map((s) => s.trim().toLowerCase())
-    .filter((s, idx, arr) => s && isKnown(s) && arr.indexOf(s) === idx)
-    .slice(0, MAX_COMPARE);
-
-  const region = params.get('region') || 'All';
-  const state = params.get('state') || 'All';
-
-  if (rawView === 'single' && isKnown(rawMetro)) {
-    return {
-      view: 'single',
-      metro: rawMetro,
-      compareIds: rawMetros.length ? rawMetros : [...DEFAULT_COMPARE_IDS],
-      region,
-      state,
-    };
-  }
-  if (rawView === 'compare') {
-    return {
-      view: 'compare',
-      metro: isKnown(rawMetro) ? rawMetro : 'm001',
-      compareIds: rawMetros.length >= 2 ? rawMetros : [...DEFAULT_COMPARE_IDS],
-      region,
-      state,
-    };
-  }
+  const knownIds = validIds ? new Set(validIds) : null;
+  const known = (id) => METRO_ID_RE.test(id) && (!knownIds || knownIds.has(id));
+  const requestedView = (params.get('view') || '').toLowerCase();
+  const metro = (params.get('metro') || '').toLowerCase();
+  const view = requestedView === 'single' && known(metro)
+    ? 'single' : requestedView === 'compare' ? 'compare' : 'atlas';
+  const metros = params.get('metros');
+  const ids = (metros || '').split(',').map((id) => id.trim().toLowerCase()).filter(known);
+  const region = params.get('region');
+  const state = (params.get('state') || '').toUpperCase();
+  const bedroom = (params.get('bedroom') || '').toLowerCase();
+  const sortBy = params.get('sort');
   return {
-    view: 'atlas',
-    metro: isKnown(rawMetro) ? rawMetro : 'm001',
-    compareIds: rawMetros.length ? rawMetros : [...DEFAULT_COMPARE_IDS],
-    region,
-    state,
+    view,
+    metro: known(metro) ? metro : 'm001',
+    compareIds: ids.length || metros === '' ? [...new Set(ids)].slice(0, MAX_COMPARE) : DEFAULT_COMPARE_IDS.filter(known),
+    region: REGIONS.includes(region) ? region : 'All',
+    state: /^[A-Z]{2}$/.test(state) && (!validStates || validStates.includes(state)) ? state : 'All',
+    search: params.get('q') || '',
+    bedroom: /^[0-4]br$/.test(bedroom) ? bedroom : '2br',
+    sortBy: SORT_KEYS.includes(sortBy) ? sortBy : 'population',
+    ascending: params.get('dir') === 'asc',
   };
 }
 
 export function buildAtlasUrl(state, baseHref = '') {
   const params = new URLSearchParams();
-  if (state.view === 'single' && METRO_ID_RE.test(state.metro || '')) {
-    params.set('view', 'single');
-    params.set('metro', state.metro);
-  } else if (state.view === 'compare') {
-    params.set('view', 'compare');
-    const ids = (state.compareIds || DEFAULT_COMPARE_IDS)
-      .filter((id) => METRO_ID_RE.test(id))
-      .slice(0, MAX_COMPARE);
-    params.set('metros', (ids.length ? ids : DEFAULT_COMPARE_IDS).join(','));
-  } else {
-    if (state.region && state.region !== 'All') params.set('region', state.region);
-    if (state.state && state.state !== 'All') params.set('state', state.state);
-  }
+  const hasMetro = METRO_ID_RE.test(state.metro || '');
+  if (state.view === 'single' && hasMetro) params.set('view', 'single');
+  if (state.view === 'compare') params.set('view', 'compare');
+  if (hasMetro && (state.view === 'single' || state.metro !== 'm001')) params.set('metro', state.metro);
+  const ids = [...new Set(state.compareIds || DEFAULT_COMPARE_IDS)]
+    .filter((id) => METRO_ID_RE.test(id)).slice(0, MAX_COMPARE).join(',');
+  if (state.view === 'compare' || ids !== DEFAULT_COMPARE_IDS.join(',')) params.set('metros', ids);
+  if (REGIONS.includes(state.region) && state.region !== 'All') params.set('region', state.region);
+  if (/^[A-Z]{2}$/.test(state.state || '')) params.set('state', state.state);
+  if (state.search) params.set('q', state.search);
+  if (SORT_KEYS.includes(state.sortBy) && state.sortBy !== 'population') params.set('sort', state.sortBy);
+  if (state.ascending) params.set('dir', 'asc');
+  if (/^[0134]br$/.test(state.bedroom || '')) params.set('bedroom', state.bedroom);
   const qs = params.toString();
   const cleanBase = baseHref ? baseHref.split('?')[0].split('#')[0] : '';
-  return qs ? `${cleanBase}?${qs}` : cleanBase || './';
+  return qs ? cleanBase + '?' + qs : cleanBase || './';
 }
 
 // A HUD FMR already includes essential utilities. Compare a particular listing

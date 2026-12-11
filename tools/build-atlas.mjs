@@ -11,7 +11,10 @@
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { compareListing } from '../src/atlas-state.mjs';
+import {
+  buildAtlasUrl, compareListing, DEFAULT_COMPARE_IDS, MAX_COMPARE,
+  METRO_ID_RE, parseAtlasUrl, REGIONS, SORT_KEYS,
+} from '../src/atlas-state.mjs';
 import { buildIndexData } from './registry/registry-format.mjs';
 
 function sha256(buf) {
@@ -151,11 +154,15 @@ function buildHtml(metros) {
   .tab-btn.active { background: #ffffff; color: var(--navy); border-color: #ffffff; }
   .badge-count { background: var(--amber); color: #fff; font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 99px; }
 
+  .downloads { margin-top: 14px; color: #d1e2e8; }
+  .downloads summary { width: fit-content; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .downloads summary:hover { color: white; }
   .download-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 12.5px; color: #b8d0d9; }
   .dl-link { color: #fff; background: rgba(255,255,255,0.11); border: 1px solid rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 6px; font-weight: 600; font-size: 12px; }
   .dl-link:hover { background: rgba(255,255,255,0.22); text-decoration: none; }
 
   main { padding: 20px 20px 44px; }
+  .kpi-grid[hidden] { display: none; }
   .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
   .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow); }
   .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); font-weight: 700; }
@@ -170,6 +177,7 @@ function buildHtml(metros) {
   .controls { min-width: 0; max-width: 100%; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
   .search-input, .select-input { max-width: 100%; border: 1px solid var(--border); background: #fff; color: var(--ink); border-radius: 8px; padding: 8px 11px; font-size: 13.5px; }
   .search-input { flex: 1 1 220px; min-width: 180px; }
+  .filter-count { font-size: 13px; color: var(--ink-soft); margin: 0; }
   .pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
   .pill { border: 1px solid var(--border); background: var(--surface-muted); color: var(--ink); padding: 6px 11px; border-radius: 99px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
   .pill.active { background: var(--navy); color: #fff; border-color: var(--navy); }
@@ -259,16 +267,31 @@ function buildHtml(metros) {
   @media (max-width: 560px) {
     .hero { padding: 14px 12px 12px; }
     .eyebrow { font-size: 10px; margin-bottom: 3px; }
-    h1 { font-size: 21px; margin-bottom: 4px; }
-    .subtitle { font-size: 12.5px; line-height: 1.35; }
-    .hero-top { gap: 8px; }
+    h1 { font-size: clamp(18px, 5vw, 21px); margin-bottom: 0; }
+    .subtitle { display: none; }
+    .hero-top { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    .downloads { margin-top: 10px; }
+    .downloads summary { font-size: 12px; }
+    .nav-tabs .tab-btn { flex: auto; justify-content: center; }
+    .kpi-label { font-size: 10px; letter-spacing: .04em; }
+    .kpi-val { line-height: 1.25; }
+    .panel-title { font-size: 15px; }
+    .filter-count { font-size: 12px; }
+    .filter-count span { display: none; }
+    .filter-tools { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+    .filter-tools input { grid-column: 1 / -1; font-size: 16px; }
+    .filter-tools select { min-width: 0; padding-inline: 6px; }
+    .region-row .pill { padding: 7px 8px; font-size: 12px; }
+    .region-row .region-count { display: none; }
+    #open-compare-cta { width: 100%; }
+    #clear-filters { font-size: 12px; padding: 6px 8px; }
     .nav-tabs { margin-top: 10px; gap: 6px; }
     .tab-btn { padding: 6px 10px; font-size: 12px; }
     .download-bar { margin-top: 10px; padding-top: 8px; gap: 5px; font-size: 11px; }
     .dl-link { padding: 3px 7px; font-size: 11px; }
     main { padding: 12px 10px 28px; }
     .kpi-grid { grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
-    .kpi { padding: 10px 10px; }
+    .kpi { padding: 9px 10px; }
     .kpi-val { font-size: 16px; }
     .kpi-sub { font-size: 11px; }
     .panel { padding: 12px 11px; margin-bottom: 12px; }
@@ -282,33 +305,35 @@ function buildHtml(metros) {
   <div class="wrap">
     <div class="hero-top">
       <div>
-        <div class="eyebrow">Civic Open-Data Atlas · CC0-1.0 Public Domain</div>
+        <div class="eyebrow">HUD FY 2026 · Census and EIA 2024</div>
         <h1>US Metro Rent &amp; Utility Atlas</h1>
-        <p class="subtitle">Verified HUD FY 2026 Fair Market Rents, U.S. Census 2024 ACS 1-Year median gross rent and rent burden, and EIA 2024 state residential electricity rates across the 30 largest U.S. metropolitan areas.</p>
+        <p class="subtitle">Compare gross rents, renter burden and electricity bills across 30 U.S. metros.</p>
       </div>
       <div>
-        <button id="copy-link-top" class="tab-btn" type="button">Copy shareable link</button>
+        <button id="copy-link-top" class="tab-btn" type="button" aria-label="Copy link with search and filters" title="Includes your current search and filters">Copy link</button>
       </div>
     </div>
     <nav class="nav-tabs" aria-label="Atlas views">
-      <button id="tab-atlas" class="tab-btn active" type="button">30-Metro Atlas</button>
-      <button id="tab-compare" class="tab-btn" type="button">Compare Metros <span id="compare-badge" class="badge-count">4</span></button>
-      <button id="tab-single" class="tab-btn" type="button">Metro Detail</button>
+      <button id="tab-atlas" class="tab-btn active" type="button">Directory</button>
+      <button id="tab-compare" class="tab-btn" type="button">Compare <span id="compare-badge" class="badge-count">4</span></button>
+      <button id="tab-single" class="tab-btn" type="button">Metro details</button>
     </nav>
-    <div class="download-bar">
-      <span>Open exports:</span>
+    <details class="downloads">
+      <summary>Data downloads and sources</summary>
+      <div class="download-bar">
       <a class="dl-link" href="./data.csv" download>data.csv</a>
       <a class="dl-link" href="./data.ndjson" download>data.ndjson</a>
       <a class="dl-link" href="./catalog.json">catalog.json</a>
       <a class="dl-link" href="./datapackage.json">datapackage.json</a>
       <a class="dl-link" href="./use.txt">use.txt</a>
       <a class="dl-link" href="./docs/SOURCES.md">Sources &amp; SHA-256</a>
-    </div>
+      </div>
+    </details>
   </div>
 </header>
 
 <main class="wrap">
-  <section id="kpi-strip" class="kpi-grid" aria-label="National 30-metro summary"></section>
+  <section id="kpi-strip" class="kpi-grid" aria-label="Summary of matching metros"></section>
   <div id="app-root"></div>
 </main>
 
@@ -322,13 +347,18 @@ function buildHtml(metros) {
 <script id="atlas-data" type="application/json">${payload}</script>
 <script>
 (() => {
+  // Keep the offline viewer and the importable helpers on the same URL contract.
+  const DEFAULT_COMPARE_IDS = ${JSON.stringify(DEFAULT_COMPARE_IDS)};
+  const MAX_COMPARE = ${MAX_COMPARE};
+  const METRO_ID_RE = ${METRO_ID_RE};
+  const REGIONS = ${JSON.stringify(REGIONS)};
+  const SORT_KEYS = ${JSON.stringify(SORT_KEYS)};
+  ${parseAtlasUrl.toString()}
+  ${buildAtlasUrl.toString()}
   ${compareListing.toString()}
 
   const METROS = JSON.parse(document.getElementById('atlas-data').textContent);
   const BY_ID = new Map(METROS.map((m) => [m.metro_id, m]));
-  const DEFAULT_COMPARE = ['m001', 'm002', 'm003', 'm025'];
-  const MAX_COMPARE = 6;
-  const REGIONS = ['All', 'Northeast', 'Midwest', 'South', 'West'];
   const STATES = ['All', ...Array.from(new Set(METROS.map((m) => m.primary_state))).sort()];
 
   const fmtUsd = (n, d = 0) => '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -350,44 +380,8 @@ function buildHtml(metros) {
     '4br': m.hud_fmr.fmr_4br_usd,
   }[br] ?? m.hud_fmr.fmr_2br_usd);
 
-  function parseInitialState() {
-    const params = new URLSearchParams(window.location.search);
-    const v = (params.get('view') || '').toLowerCase();
-    const metro = (params.get('metro') || '').toLowerCase();
-    const metrosParam = (params.get('metros') || '')
-      .split(',')
-      .map((s) => s.trim().toLowerCase())
-      .filter((id, idx, arr) => BY_ID.has(id) && arr.indexOf(id) === idx)
-      .slice(0, MAX_COMPARE);
-    const region = REGIONS.includes(params.get('region')) ? params.get('region') : 'All';
-    const state = STATES.includes(params.get('state')) ? params.get('state') : 'All';
-
-    if (v === 'single' && BY_ID.has(metro)) {
-      return { view: 'single', metro, compareIds: metrosParam.length ? metrosParam : [...DEFAULT_COMPARE], region, state, search: '', sortBy: 'population', bedroom: '2br' };
-    }
-    if (v === 'compare') {
-      return { view: 'compare', metro: BY_ID.has(metro) ? metro : 'm001', compareIds: metrosParam.length >= 2 ? metrosParam : [...DEFAULT_COMPARE], region, state, search: '', sortBy: 'population', bedroom: '2br' };
-    }
-    return { view: 'atlas', metro: BY_ID.has(metro) ? metro : 'm001', compareIds: metrosParam.length ? metrosParam : [...DEFAULT_COMPARE], region, state, search: '', sortBy: 'population', bedroom: '2br' };
-  }
-
-  let state = parseInitialState();
-
-  function buildShareUrl() {
-    const url = new URL(window.location.href);
-    url.search = '';
-    if (state.view === 'single') {
-      url.searchParams.set('view', 'single');
-      url.searchParams.set('metro', state.metro);
-    } else if (state.view === 'compare') {
-      url.searchParams.set('view', 'compare');
-      url.searchParams.set('metros', state.compareIds.join(','));
-    } else {
-      if (state.region !== 'All') url.searchParams.set('region', state.region);
-      if (state.state !== 'All') url.searchParams.set('state', state.state);
-    }
-    return url.toString();
-  }
+  const state = parseAtlasUrl(window.location.search, BY_ID.keys(), STATES);
+  const buildShareUrl = () => buildAtlasUrl(state, window.location.href);
 
   function syncHistory() {
     try {
@@ -414,28 +408,42 @@ function buildHtml(metros) {
     }
   }
 
-  function renderKpis() {
-    const fmrs2 = METROS.map((m) => m.hud_fmr.fmr_2br_usd);
-    const min2 = METROS.reduce((a, b) => (a.hud_fmr.fmr_2br_usd < b.hud_fmr.fmr_2br_usd ? a : b));
-    const max2 = METROS.reduce((a, b) => (a.hud_fmr.fmr_2br_usd > b.hud_fmr.fmr_2br_usd ? a : b));
-    const minB = METROS.reduce((a, b) => (a.census_acs.rent_burden_30pct_plus_pct < b.census_acs.rent_burden_30pct_plus_pct ? a : b));
-    const maxB = METROS.reduce((a, b) => (a.census_acs.rent_burden_30pct_plus_pct > b.census_acs.rent_burden_30pct_plus_pct ? a : b));
-    const minE = METROS.reduce((a, b) => (a.eia_electricity.cents_per_kwh < b.eia_electricity.cents_per_kwh ? a : b));
-    const maxE = METROS.reduce((a, b) => (a.eia_electricity.cents_per_kwh > b.eia_electricity.cents_per_kwh ? a : b));
-    const sorted2 = [...fmrs2].sort((a, b) => a - b);
-    const med2 = Math.round((sorted2[14] + sorted2[15]) / 2);
-
-    document.getElementById('kpi-strip').innerHTML =
-      '<div class="kpi"><div class="kpi-label">Coverage</div><div class="kpi-val">30 U.S. Metros</div><div class="kpi-sub">4 Census regions · 20 states/DC · FY26 &amp; 2024 data</div></div>' +
-      '<div class="kpi"><div class="kpi-label">2BR HUD FMR Range</div><div class="kpi-val num">' + fmtUsd(min2.hud_fmr.fmr_2br_usd) + ' – ' + fmtUsd(max2.hud_fmr.fmr_2br_usd) + '</div><div class="kpi-sub">Median ' + fmtUsd(med2) + ' · ' + esc(shortName(min2.metro_name)) + ' to ' + esc(shortName(max2.metro_name)) + '</div></div>' +
-      '<div class="kpi"><div class="kpi-label">Rent burden ≥30%</div><div class="kpi-val num">' + minB.census_acs.rent_burden_30pct_plus_pct.toFixed(1) + '% – ' + maxB.census_acs.rent_burden_30pct_plus_pct.toFixed(1) + '%</div><div class="kpi-sub">' + esc(shortName(minB.metro_name)) + ' lowest · ' + esc(shortName(maxB.metro_name)) + ' highest</div></div>' +
-      '<div class="kpi"><div class="kpi-label">EIA State Electric Rate</div><div class="kpi-val num">' + minE.eia_electricity.cents_per_kwh.toFixed(2) + '¢ – ' + maxE.eia_electricity.cents_per_kwh.toFixed(2) + '¢</div><div class="kpi-sub">' + esc(minE.primary_state) + ' (' + fmtUsd(minE.eia_electricity.avg_monthly_bill_usd, 0) + '/mo) to ' + esc(maxE.primary_state) + ' (' + fmtUsd(maxE.eia_electricity.avg_monthly_bill_usd, 0) + '/mo)</div></div>';
+  function renderKpis(list) {
+    const strip = document.getElementById('kpi-strip');
+    strip.hidden = list.length === 0;
+    if (!list.length) {
+      strip.innerHTML = '';
+      return;
+    }
+    const rents = list.map((m) => fmrValue(m, state.bedroom)).sort((a, b) => a - b);
+    const middle = Math.floor(rents.length / 2);
+    const median = rents.length % 2 ? rents[middle] : (rents[middle - 1] + rents[middle]) / 2;
+    const burdens = list.map((m) => m.census_acs.rent_burden_30pct_plus_pct);
+    const rates = list.map((m) => m.eia_electricity.cents_per_kwh);
+    const range = (values, format) => {
+      const low = Math.min(...values);
+      const high = Math.max(...values);
+      return low === high ? format(low) : format(low) + ' – ' + format(high);
+    };
+    const primary = new Set(list.map((m) => m.primary_state));
+    const dc = primary.delete('DC');
+    const stateCount = primary.size === 1 ? '1 state' : primary.size + ' states';
+    const coverage = dc ? (primary.size ? stateCount + ' and DC' : 'District of Columbia') : stateCount;
+    const stats = [
+      ['Matching metros', list.length + ' of ' + METROS.length, coverage],
+      [state.bedroom.toUpperCase() + ' HUD gross rent', range(rents, (v) => fmtUsd(v)), 'Median ' + fmtUsd(median, Number.isInteger(median) ? 0 : 2)],
+      ['Rent burden ≥30%', range(burdens, (v) => v.toFixed(1) + '%'), 'Share of renters'],
+      ['Electric rate', range(rates, (v) => v.toFixed(2) + '¢'), 'State average per kWh'],
+    ];
+    strip.innerHTML = stats.map(([label, value, note]) =>
+      '<div class="kpi"><div class="kpi-label">' + label + '</div><div class="kpi-val num">' + value +
+      '</div><div class="kpi-sub">' + note + '</div></div>'
+    ).join('');
   }
 
   function filteredMetros() {
     const q = state.search.trim().toLowerCase();
-    let list = METROS.filter((m) => {
-      if (state.region !== 'All' && m.region !== state.region) return false;
+    const list = METROS.filter((m) => {
       if (state.state !== 'All' && m.primary_state !== state.state) return false;
       if (q) {
         const hay = (m.metro_name + ' ' + m.primary_state + ' ' + m.cbsa_code + ' ' + m.region + ' ' + m.eia_electricity.state).toLowerCase();
@@ -451,7 +459,7 @@ function buildHtml(metros) {
       elec_rate: (m) => m.eia_electricity.cents_per_kwh,
       elec_bill: (m) => m.eia_electricity.avg_monthly_bill_usd,
     }[state.sortBy] || ((m) => m.census_acs.population);
-    list.sort((a, b) => keyFn(b) - keyFn(a));
+    list.sort((a, b) => (keyFn(b) - keyFn(a)) * (state.ascending ? -1 : 1));
     return list;
   }
 
@@ -487,13 +495,15 @@ function buildHtml(metros) {
   }
 
   function renderAtlasView() {
-    const list = filteredMetros();
+    const matches = filteredMetros();
+    const list = state.region === 'All' ? matches : matches.filter((m) => m.region === state.region);
+    renderKpis(list);
     const brLabel = state.bedroom.toUpperCase();
     const regionPills = REGIONS.map((r) => {
-      const count = r === 'All' ? METROS.length : METROS.filter((m) => m.region === r).length;
-      return '<button type="button" class="pill ' + (state.region === r ? 'active' : '') + '" data-region="' + r + '">' + r + ' (' + count + ')</button>';
+      const count = r === 'All' ? matches.length : matches.filter((m) => m.region === r).length;
+      return '<button type="button" id="filter-' + r + '" aria-pressed="' + (state.region === r) + '" class="pill ' + (state.region === r ? 'active' : '') + '" data-region="' + r + '">' + r + '<span class="region-count"> (' + count + ')</span></button>';
     }).join('');
-    const stateOpts = STATES.map((st) => '<option value="' + st + '"' + (state.state === st ? ' selected' : '') + '>' + (st === 'All' ? 'All states (20)' : st) + '</option>').join('');
+    const stateOpts = STATES.map((st) => '<option value="' + st + '"' + (state.state === st ? ' selected' : '') + '>' + (st === 'All' ? 'All states' : st) + '</option>').join('');
 
     const rowsHtml = list.map((m) => {
       const inCmp = state.compareIds.includes(m.metro_id);
@@ -506,7 +516,7 @@ function buildHtml(metros) {
         '<td class="num">' + burdenBadge(m.census_acs.rent_burden_30pct_plus_pct) + '</td>' +
         '<td class="num mono">' + esc(m.primary_state) + ' · ' + m.eia_electricity.cents_per_kwh.toFixed(2) + '¢</td>' +
         '<td class="num mono">' + fmtUsd(m.eia_electricity.avg_monthly_bill_usd, 2) + '</td>' +
-        '<td class="num"><button type="button" class="btn btn-sm ' + (inCmp ? 'btn-selected' : '') + '" data-toggle-compare="' + m.metro_id + '">' + (inCmp ? 'In Compare' : '+ Compare') + '</button> ' +
+        '<td class="num"><button type="button" aria-pressed="' + inCmp + '" class="btn btn-sm ' + (inCmp ? 'btn-selected' : '') + '" data-toggle-compare="' + m.metro_id + '">' + (inCmp ? 'In Compare' : '+ Compare') + '</button> ' +
         '<button type="button" class="btn btn-sm" data-open-metro="' + m.metro_id + '">Details</button></td>' +
         '</tr>'
       );
@@ -514,30 +524,32 @@ function buildHtml(metros) {
 
     return (
       '<section class="panel">' +
-      '<div class="panel-head"><h2 class="panel-title">Filter &amp; Rank 30 Major U.S. Metros</h2>' +
-      '<div class="panel-note">Showing <strong>' + list.length + '</strong> of ' + METROS.length + ' metros</div></div>' +
-      '<div class="controls">' +
-      '<input id="search-box" class="search-input" type="search" placeholder="Search metro, state, or CBSA code..." value="' + esc(state.search) + '">' +
-      '<select id="state-select" class="select-input" aria-label="Filter by state">' + stateOpts + '</select>' +
-      '<select id="sort-select" class="select-input" aria-label="Sort metros">' +
-      '<option value="population"' + (state.sortBy === 'population' ? ' selected' : '') + '>Sort: Population</option>' +
-      '<option value="fmr"' + (state.sortBy === 'fmr' ? ' selected' : '') + '>Sort by ' + brLabel + ' rent</option>' +
-      '<option value="acs_rent"' + (state.sortBy === 'acs_rent' ? ' selected' : '') + '>Sort: Census Median Rent</option>' +
-      '<option value="burden"' + (state.sortBy === 'burden' ? ' selected' : '') + '>Sort: Rent Burden %</option>' +
-      '<option value="elec_rate"' + (state.sortBy === 'elec_rate' ? ' selected' : '') + '>Sort: EIA Rate (¢/kWh)</option>' +
-      '<option value="elec_bill"' + (state.sortBy === 'elec_bill' ? ' selected' : '') + '>Sort: EIA Monthly Bill</option>' +
+      '<div class="panel-head"><h2 class="panel-title">Find and rank metros</h2>' +
+      '<div class="controls filter-count"><span role="status">' + list.length + ' of ' + METROS.length + ' metros</span>' +
+      '<button class="btn" type="button" id="clear-filters">Clear filters</button></div></div>' +
+      '<div class="controls filter-tools">' +
+      '<input id="search-box" class="search-input" type="search" aria-label="Search metro, state or CBSA code" placeholder="Search metro, state or CBSA code" value="' + esc(state.search) + '">' +
+      '<select id="state-select" class="select-input" aria-label="Filter by primary state">' + stateOpts + '</select>' +
+      '<select id="sort-select" class="select-input" aria-label="Rank metros by">' +
+      '<option value="population"' + (state.sortBy === 'population' ? ' selected' : '') + '>Population</option>' +
+      '<option value="fmr"' + (state.sortBy === 'fmr' ? ' selected' : '') + '>' + brLabel + ' HUD rent</option>' +
+      '<option value="acs_rent"' + (state.sortBy === 'acs_rent' ? ' selected' : '') + '>Median rent</option>' +
+      '<option value="burden"' + (state.sortBy === 'burden' ? ' selected' : '') + '>Rent burden</option>' +
+      '<option value="elec_rate"' + (state.sortBy === 'elec_rate' ? ' selected' : '') + '>Electric rate</option>' +
+      '<option value="elec_bill"' + (state.sortBy === 'elec_bill' ? ' selected' : '') + '>Electric bill</option>' +
       '</select>' +
+      '<button type="button" class="btn" id="sort-direction" title="Reverse sort direction">' + (state.ascending ? '↑ Lowest first' : '↓ Highest first') + '</button>' +
       '<select id="bedroom-select" class="select-input" aria-label="HUD FMR bedroom size">' +
-      '<option value="0br"' + (state.bedroom === '0br' ? ' selected' : '') + '>HUD rent · Studio (0BR)</option>' +
-      '<option value="1br"' + (state.bedroom === '1br' ? ' selected' : '') + '>HUD rent · 1-Bedroom</option>' +
-      '<option value="2br"' + (state.bedroom === '2br' ? ' selected' : '') + '>HUD rent · 2-Bedroom</option>' +
-      '<option value="3br"' + (state.bedroom === '3br' ? ' selected' : '') + '>HUD rent · 3-Bedroom</option>' +
-      '<option value="4br"' + (state.bedroom === '4br' ? ' selected' : '') + '>HUD rent · 4-Bedroom</option>' +
+      '<option value="0br"' + (state.bedroom === '0br' ? ' selected' : '') + '>Studio (0BR)</option>' +
+      '<option value="1br"' + (state.bedroom === '1br' ? ' selected' : '') + '>1 bedroom</option>' +
+      '<option value="2br"' + (state.bedroom === '2br' ? ' selected' : '') + '>2 bedrooms</option>' +
+      '<option value="3br"' + (state.bedroom === '3br' ? ' selected' : '') + '>3 bedrooms</option>' +
+      '<option value="4br"' + (state.bedroom === '4br' ? ' selected' : '') + '>4 bedrooms</option>' +
       '</select>' +
       '</div>' +
       '<div class="controls" style="justify-content:space-between;margin-bottom:4px;">' +
-      '<div class="pill-row">' + regionPills + '</div>' +
-      '<button type="button" class="btn btn-primary" id="open-compare-cta">Open Comparator (' + state.compareIds.length + ' selected)</button>' +
+      '<div class="pill-row region-row">' + regionPills + '</div>' +
+      '<button type="button" class="btn btn-primary" id="open-compare-cta">Compare selected metros (' + state.compareIds.length + ')</button>' +
       '</div>' +
       '</section>' +
 
@@ -639,21 +651,37 @@ function buildHtml(metros) {
       ['Canonical JSON Record', (m) => '<a href="./data/' + m.metro_id + '/data.json" download="' + m.metro_id + '-data.json">data/' + m.metro_id + '/data.json</a>'],
     ].map(([label, fn]) => '<tr><td><strong>' + label + '</strong></td>' + selected.map((m) => '<td class="num mono">' + fn(m) + '</td>').join('') + '</tr>').join('');
 
-    return (
+    // Pick one representative per primary state when comparing state averages.
+    const byPopulation = [...METROS].sort((a, b) => b.census_acs.population - a.census_acs.population);
+    const states = byPopulation.filter((m, i) => byPopulation.findIndex((x) => x.primary_state === m.primary_state) === i);
+    const extremes = (list, value) => {
+      const ranked = [...list].sort((a, b) => value(a) - value(b));
+      return [...new Set([...ranked.slice(0, 2), ...ranked.slice(-2)])];
+    };
+    const presets = [
+      ['Largest populations', byPopulation.slice(0, 5)],
+      [state.bedroom.toUpperCase() + ' rent · low and high', extremes(METROS, (m) => fmrValue(m, state.bedroom))],
+      ['State bills · low and high', extremes(states, (m) => m.eia_electricity.avg_monthly_bill_usd)],
+      ['Rent burden · low and high', extremes(METROS, (m) => m.census_acs.rent_burden_30pct_plus_pct)],
+    ].map(([label, metros]) =>
+      '<button type="button" class="pill" data-preset="' + metros.map((m) => m.metro_id).join(',') + '">' + label + '</button>'
+    ).join('');
+
+    const controls =
       '<section class="panel">' +
       '<div class="panel-head"><h2 class="panel-title">Multi-Metro Rent &amp; Utility Comparator (up to 6 metros)</h2>' +
       '<button type="button" class="btn btn-primary" id="copy-compare-link">Copy Compare Link</button></div>' +
       '<div class="compare-bar">' + chips +
       (selected.length < MAX_COMPARE ? '<select id="add-compare-select" class="select-input" aria-label="Add metro to comparison"><option value="">+ Add metro...</option>' + addOpts + '</select>' : '') +
       '</div>' +
-      '<div class="pill-row">' +
-      '<button type="button" class="pill" data-preset="m001,m002,m003,m004,m005">Top 5 Metros</button>' +
-      '<button type="button" class="pill" data-preset="m013,m001,m025,m008,m010">Coastal vs Sun Belt</button>' +
-      '<button type="button" class="pill" data-preset="m015,m023,m011,m013">Lowest vs Highest Electric</button>' +
-      '<button type="button" class="pill" data-preset="m006,m020,m028,m023">Most vs Least Rent-Burdened</button>' +
-      '</div>' +
-      '</section>' +
-
+      '<div class="pill-row">' + presets + '</div>' +
+      '</section>';
+    if (selected.length < 2) {
+      const prompt = selected.length ? 'Choose one more metro to compare.' : 'Choose at least two metros to compare.';
+      return controls + '<div class="panel" role="status">' + prompt + '</div>';
+    }
+    return (
+      controls +
       '<section class="panel">' +
       '<div class="panel-head"><h2 class="panel-title">HUD gross rent by bedroom count</h2><span class="panel-note">Figures for all five sizes are listed below</span></div>' +
       renderCompareChart(selected) +
@@ -710,7 +738,7 @@ function buildHtml(metros) {
       '<h2 class="panel-title" style="font-size:21px;margin-top:2px;">' + esc(m.metro_name) + '</h2></div>' +
       '<div class="controls" style="margin:0;">' +
       '<select id="single-metro-select" class="select-input" aria-label="Switch metro">' + metroSelect + '</select>' +
-      '<button type="button" class="btn ' + (inCmp ? 'btn-selected' : '') + '" data-toggle-compare="' + m.metro_id + '">' + (inCmp ? 'In Compare' : '+ Add to Compare') + '</button>' +
+      '<button id="single-compare" type="button" aria-pressed="' + inCmp + '" class="btn ' + (inCmp ? 'btn-selected' : '') + '" data-toggle-compare="' + m.metro_id + '">' + (inCmp ? 'In Compare' : '+ Add to Compare') + '</button>' +
       '<a class="btn" href="./data/' + m.metro_id + '/data.json" download="' + m.metro_id + '-data.json">Download JSON</a>' +
       '<button type="button" class="btn btn-primary" id="copy-single-link">Copy Link</button>' +
       '</div></div>' +
@@ -765,6 +793,7 @@ function buildHtml(metros) {
   }
 
   function render() {
+    const activeId = document.activeElement?.id;
     document.getElementById('tab-atlas').classList.toggle('active', state.view === 'atlas');
     document.getElementById('tab-compare').classList.toggle('active', state.view === 'compare');
     document.getElementById('tab-single').classList.toggle('active', state.view === 'single');
@@ -772,10 +801,12 @@ function buildHtml(metros) {
     syncHistory();
 
     const root = document.getElementById('app-root');
+    document.getElementById('kpi-strip').hidden = state.view !== 'atlas';
     if (state.view === 'compare') root.innerHTML = renderCompareView();
     else if (state.view === 'single') root.innerHTML = renderSingleView();
     else root.innerHTML = renderAtlasView();
     bindViewEvents();
+    if (activeId) document.getElementById(activeId)?.focus({ preventScroll: true });
   }
 
   function toggleCompare(id) {
@@ -792,6 +823,17 @@ function buildHtml(metros) {
         return;
       }
       state.compareIds = [...state.compareIds, id];
+    }
+    // Keep the active listing in the DOM. Its numbers never enter shareable state.
+    if (state.view === 'single') {
+      const toggle = document.getElementById('single-compare');
+      const included = state.compareIds.includes(id);
+      toggle.classList.toggle('btn-selected', included);
+      toggle.textContent = included ? 'In Compare' : '+ Add to Compare';
+      toggle.setAttribute('aria-pressed', String(included));
+      document.getElementById('compare-badge').textContent = String(state.compareIds.length);
+      syncHistory();
+      return;
     }
     render();
   }
@@ -835,6 +877,13 @@ function buildHtml(metros) {
         if (next) { next.focus(); next.setSelectionRange(pos, pos); }
       });
     }
+    const clear = document.getElementById('clear-filters');
+    if (clear) clear.addEventListener('click', () => {
+      Object.assign(state, { search: '', region: 'All', state: 'All' });
+      render();
+    });
+    const direction = document.getElementById('sort-direction');
+    if (direction) direction.addEventListener('click', () => { state.ascending = !state.ascending; render(); });
     const stateSel = document.getElementById('state-select');
     if (stateSel) stateSel.addEventListener('change', (e) => { state.state = e.target.value; render(); });
     const sortSel = document.getElementById('sort-select');
@@ -843,7 +892,6 @@ function buildHtml(metros) {
     if (brSel) brSel.addEventListener('change', (e) => { state.bedroom = e.target.value; render(); });
     const openCmp = document.getElementById('open-compare-cta');
     if (openCmp) openCmp.addEventListener('click', () => {
-      if (state.compareIds.length < 2) state.compareIds = [...DEFAULT_COMPARE];
       state.view = 'compare';
       render();
     });
@@ -880,14 +928,12 @@ function buildHtml(metros) {
 
   document.getElementById('tab-atlas').addEventListener('click', () => { state.view = 'atlas'; render(); });
   document.getElementById('tab-compare').addEventListener('click', () => {
-    if (state.compareIds.length < 2) state.compareIds = [...DEFAULT_COMPARE];
     state.view = 'compare';
     render();
   });
   document.getElementById('tab-single').addEventListener('click', () => { state.view = 'single'; render(); });
   document.getElementById('copy-link-top').addEventListener('click', copyShareLink);
 
-  renderKpis();
   render();
 })();
 </script>

@@ -29,6 +29,9 @@ The rent burden share comes from [ACS B25070](https://api.census.gov/data/2024/a
 - **Interactive site:** https://loopfunder.github.io/us-rent-utility-atlas/
   - Single metro deep link: `?view=single&metro=m001`
   - Multi-metro comparator deep link: `?view=compare&metros=m001,m002,m003`
+  - [Lowest four-bedroom rents in the West](https://loopfunder.github.io/us-rent-utility-atlas/?region=West&sort=fmr&dir=asc&bedroom=4br)
+  - Shared links include the search text (`q`), primary state, region, sort, direction, bedroom count and selected metros. An explicit empty `metros=` preserves a cleared selection. Clearing the location filters keeps the chosen bedroom size and comparison.
+  - Comparison shortcuts use all metros. The state bill shortcut uses one metro per primary state, choosing the most populous representative. The low and high shortcuts show the two smallest and two largest values in ascending order.
 - **Machine-readable exports:** `catalog.json`, `data.csv`, `data.ndjson`, `datapackage.json`, and `use.txt`.
 - **Reproduce from official federal sources:**
 
