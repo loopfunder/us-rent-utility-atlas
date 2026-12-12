@@ -190,25 +190,35 @@
     th, td { padding: 8px 6px; font-size: 12px; }
   }
 </style>
+  <link rel="stylesheet" href="./src/studio/theme.css">
 </head>
 <body>
+  <nav class="lf-nav" aria-label="Loopfunder">
+  <div class="lf-inner">
+    <a class="lf-brand" href="https://loopfunder.com/"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
+  <rect width="44" height="44" rx="13" fill="#114a3b"/>
+  <g transform="rotate(-29 22 22)" stroke="#f9f7ef" stroke-width="3.5" stroke-linecap="round">
+    <path d="M22 22c-3-5-5-8-9-8a8 8 0 0 0 0 16c4.5 0 6.3-3.7 9-8s5-8 9-8a8 8 0 0 1 0 16c-2.4 0-4.3-1.1-5.8-3.2"/>
+    <circle cx="31" cy="22" r="2.4" stroke="none" fill="#ffd56b"/>
+  </g>
+</svg>Loopfunder</a>
+    <a class="lf-browse" href="https://loopfunder.com/help-build">All projects</a>
+    <a class="lf-board" href="https://loopfunder.com/help-build/us-rent-utility-atlas">Project board <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+</nav>
 <header class="hero">
-  <div class="wrap">
-    <div class="hero-top">
+    <div class="atlas-splash"><div class="wrap"><div class="atlas-intro"><div class="hero-top">
       <div>
         <div class="eyebrow">HUD FY 2026 · Census and EIA 2024</div>
-        <h1>US Metro Rent &amp; Utility Atlas</h1>
-        <p class="subtitle">Compare gross rents, renter burden and electricity bills across 30 U.S. metros.</p>
+        <h1>US rents &amp; utilities</h1>
+        <p class="subtitle">Compare gross rents, rent burden and electricity bills across 30 metro areas. Check a listing against local figures.</p>
       </div>
-      <div>
-        <button id="copy-link-top" class="tab-btn" type="button" aria-label="Copy link with search and filters" title="Includes your current search and filters">Copy link</button>
-      </div>
-    </div>
-    <nav class="nav-tabs" aria-label="Atlas views">
+    </div></div></div></div>
+    <div class="wrap"><div class="atlas-nav"><nav class="nav-tabs" aria-label="Atlas views">
       <button id="tab-atlas" class="tab-btn active" type="button">Directory</button>
       <button id="tab-compare" class="tab-btn" type="button">Compare <span id="compare-badge" class="badge-count">4</span></button>
       <button id="tab-single" class="tab-btn" type="button">Metro details</button>
-    </nav>
+    </nav><button id="copy-link-top" class="tab-btn" type="button" aria-label="Copy link with search and filters" title="Includes your current search and filters">Copy link</button></div>
     <details class="downloads">
       <summary>Data downloads and sources</summary>
       <div class="download-bar">
@@ -219,9 +229,8 @@
       <a class="dl-link" href="./use.txt">use.txt</a>
       <a class="dl-link" href="./docs/SOURCES.md">Sources &amp; SHA-256</a>
       </div>
-    </details>
-  </div>
-</header>
+    </details></div>
+  </header>
 
 <main class="wrap">
   <section id="kpi-strip" class="kpi-grid" aria-label="Summary of matching metros"></section>
