@@ -17,11 +17,11 @@ Downloads official public datasets directly from three U.S. federal agencies:
 
 Emits:
   - data/m001/data.json .. data/m030/data.json (canonical sorted-key CC0-1.0 JSON)
-  - desk/items/m001.json .. desk/items/m030.json (matching metro slot metadata)
-  - desk/credits.json (verified contributor credit ledger for ~atlas-curator)
   - docs/SOURCES.md (full agency provenance ledger with URLs, bytes, and SHA-256)
 
-Pure Python 3 standard library (no third-party dependencies).
+Compares the rolling HUD service with the checked-in FY 2026 source digests.
+Waits for all inputs before writing. Contributor credits and desk items are
+maintained independently. Python 3.10+ standard library only.
 """
 
 from __future__ import annotations
@@ -29,7 +29,6 @@ from __future__ import annotations
 import datetime
 import hashlib
 import json
-import os
 import re
 import sys
 import urllib.parse
@@ -172,11 +171,10 @@ def parse_xlsx_first_sheet(xlsx_bytes: bytes) -> list[list[str | float | None]]:
 
 def parse_eia_table_5a(xlsx_bytes: bytes) -> tuple[str, dict[str, dict]]:
     rows = parse_xlsx_first_sheet(xlsx_bytes)
-    title_line = str(rows[0][0] or "").strip() if rows else ""
-    subtitle_line = str(rows[1][0] or "").strip() if len(rows) > 1 else ""
+    title_line = str(rows[0][0] or "").strip() if rows and rows[0] else ""
+    if not re.fullmatch(r"2024\s+Average Monthly Bill\s*[-–]\s*Residential", title_line, re.I):
+        raise ValueError(f"Expected EIA 2024 residential Table 5A, received {title_line!r}. Review the reporting year.")
     period = "2024 Annual (EIA Table 5A, Forms EIA-861)"
-    if "2024" not in title_line:
-        period = f"{title_line} {subtitle_line}".strip()
     by_state: dict[str, dict] = {}
     for row in rows[3:]:
         if len(row) < 5 or not isinstance(row[0], str):
@@ -224,6 +222,21 @@ def canonical_json(obj: object) -> str:
 
 def normalize_spaces(s: str) -> str:
     return re.sub(r"\s+", " ", s.strip())
+
+
+def verify_hud_snapshot(metro_id: str, record_path: Path, url: str, digest: str, size: int) -> None:
+    """The eGIS query has no year field. Require the pinned FY 2026 response."""
+    error = f"{metro_id}: missing or changed HUD FY 2026 source. Check the official schedule before refreshing."
+    try:
+        pinned = json.loads(record_path.read_text(encoding="utf-8"))
+        hud = pinned["sources"]["hud_fmr"]
+        year = pinned["hud_fmr"]["fy"]
+        nested_source = (hud["url"], hud["sha256"], hud["bytes"])
+        primary_source = (pinned["source_url"], pinned["source_sha256"], pinned["source_bytes"])
+    except (FileNotFoundError, KeyError, TypeError, json.JSONDecodeError) as exc:
+        raise ValueError(error) from exc
+    if year != 2026 or nested_source != (url, digest, size) or primary_source != nested_source:
+        raise ValueError(error)
 
 
 def main() -> int:
@@ -276,7 +289,7 @@ def main() -> int:
     bur_tbl = parse_pipe_table(census_raw["census_acs_b25070"], "GEO_ID")
 
     # 3. Fetch per-metro HUD FY 2026 FMR JSON and assemble all 30 canonical records
-    credits_items: dict[str, dict] = {}
+    outputs: dict[Path, str] = {}
     hud_provenance_rows: list[tuple[str, str, str, int, str, str]] = []
 
     for metro_id, cbsa_code, fmr_code, state_abbr, state_name, region in METROS:
@@ -309,6 +322,8 @@ def main() -> int:
         h_url = hud_query_url(fmr_code)
         h_raw = fetch_bytes(h_url)
         h_sha = sha256_hex(h_raw)
+        out_path = ROOT / "data" / metro_id / "data.json"
+        verify_hud_snapshot(metro_id, out_path, h_url, h_sha, len(h_raw))
         h_doc = json.loads(h_raw.decode("utf-8"))
         feats = h_doc.get("features") or []
         if len(feats) != 1:
@@ -379,68 +394,12 @@ def main() -> int:
             "title": metro_name,
         }
 
-        out_dir = ROOT / "data" / metro_id
-        out_dir.mkdir(parents=True, exist_ok=True)
-        out_path = out_dir / "data.json"
-        out_path.write_text(canonical_json(record), encoding="utf-8", newline="\n")
-
-        # Update matching desk/items/mNNN.json metadata
-        slot_path = ROOT / "desk" / "items" / f"{metro_id}.json"
-        slot_doc = {
-            "item_id": metro_id,
-            "title": metro_name,
-            "points": 3,
-            "agree": 2,
-            "slot_path": f"data/{metro_id}/data.json",
-            "detail": {
-                "summary": f"Extract canonical HUD FY 2026 FMR, EIA 2024 residential electricity, and Census 2024 ACS 1-Year rent metrics for {metro_name} (CBSA {cbsa_code}).",
-                "effort": "light",
-                "tier": "starter" if int(metro_id[1:]) <= 10 else ("mid" if int(metro_id[1:]) <= 20 else "final"),
-                "cbsa_code": cbsa_code,
-                "primary_state": state_abbr,
-                "region": region,
-                "measures": [
-                    "canonical data.json",
-                    "blind agreement = 2",
-                    "CC0-1.0 only",
-                    "attested_original: true",
-                ],
-            },
-            "spec": {
-                "tier": "starter" if int(metro_id[1:]) <= 10 else ("mid" if int(metro_id[1:]) <= 20 else "final"),
-                "agree": 2,
-                "canonical_file": "data.json",
-                "allowed_licences": ["CC0-1.0"],
-                "require_attested_original": True,
-                "limits": {
-                    "max_bytes": 65536,
-                    "sorted_keys": True,
-                    "no_timestamps": True,
-                },
-            },
-        }
-        slot_path.write_text(json.dumps(slot_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-
-        credits_items[metro_id] = {
-            "maker": "~atlas-curator",
-            "makers": ["~atlas-curator"],
-        }
+        outputs[out_path] = canonical_json(record)
         print(
             f"  {metro_id} | {metro_name:44s} | 2BR FMR=${attrs['FMR_2BDR']:4d} | "
             f"ACS Rent=${med_rent:4d} | Burden={burden_pct:4.1f}% | "
             f"Elec={eia_state['cents_per_kwh']:5.2f}c (${eia_state['avg_monthly_bill_usd']:6.2f})"
         )
-
-    # Write desk/credits.json
-    credits_doc = {
-        "schema": "loopfunder-desk-credits-v1",
-        "slug": "us-rent-utility-atlas",
-        "source": "https://loopfunder.com/api/desk?action=board&project=us-rent-utility-atlas",
-        "items": credits_items,
-    }
-    (ROOT / "desk" / "credits.json").write_text(
-        json.dumps(credits_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
-    )
 
     # Write docs/SOURCES.md with full provenance & SHA-256 ledger
     sources_md_lines = [
@@ -485,8 +444,11 @@ def main() -> int:
             "",
         ]
     )
-    (ROOT / "docs" / "SOURCES.md").write_text("\n".join(sources_md_lines), encoding="utf-8", newline="\n")
-    print(f"OK: wrote 30 canonical records, desk/items/m001..m030.json, desk/credits.json, and docs/SOURCES.md")
+    outputs[ROOT / "docs" / "SOURCES.md"] = "\n".join(sources_md_lines)
+    # Never mix a partial download with the previous published series.
+    for path, text in outputs.items():
+        path.write_text(text, encoding="utf-8", newline="\n")
+    print(f"OK: wrote {len(METROS)} canonical records and docs/SOURCES.md")
     return 0
 
 
