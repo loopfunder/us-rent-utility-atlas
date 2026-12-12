@@ -4,6 +4,8 @@ Open, verifiable housing rent and residential electricity benchmarks across the 
 
 **Live interactive atlas:** https://loopfunder.github.io/us-rent-utility-atlas/
 
+[Review a worked example](docs/QUALITY-GAUNTLET.md) and check its source, arithmetic and presentation.
+
 ## What Is Included
 
 Each canonical record (`data/m001/data.json` through `data/m030/data.json`) combines freshly extracted values from three official U.S. federal datasets with exact source URLs, fetch dates, byte counts, and SHA-256 digests:
